@@ -1,0 +1,1365 @@
+[
+  {
+    "id": "villa",
+    "pano": "pano-villa.jpg",
+    "referenceName": "Lythwood Room",
+    "desc": "Фотосфера: Lythwood Room · Спальня-гостиная с тёплым освещением",
+    "photos": [
+      {
+        "file": "pano-villa-view-2.jpg",
+        "caption": "Спальня",
+        "author": "Poly Haven",
+        "source": "https://polyhaven.com/a/lythwood_room",
+        "license": "CC0",
+        "licenseUrl": "https://polyhaven.com/license",
+        "yaw": -1.5707963267948966
+      },
+      {
+        "file": "pano-villa-view-1.jpg",
+        "caption": "Камин и окно",
+        "author": "Poly Haven",
+        "source": "https://polyhaven.com/a/lythwood_room",
+        "license": "CC0",
+        "licenseUrl": "https://polyhaven.com/license",
+        "yaw": -6.283185307179586
+      },
+      {
+        "file": "pano-villa-view-4.jpg",
+        "caption": "Шкаф и окно",
+        "author": "Poly Haven",
+        "source": "https://polyhaven.com/a/lythwood_room",
+        "license": "CC0",
+        "licenseUrl": "https://polyhaven.com/license",
+        "yaw": -4.71238898038469
+      }
+    ],
+    "allPhotos": [
+      {
+        "file": "pano-villa-view-1.jpg",
+        "caption": "Камин и окно",
+        "author": "Poly Haven",
+        "source": "https://polyhaven.com/a/lythwood_room",
+        "license": "CC0",
+        "licenseUrl": "https://polyhaven.com/license",
+        "yaw": -6.283185307179586
+      },
+      {
+        "file": "pano-villa-view-2.jpg",
+        "caption": "Спальня",
+        "author": "Poly Haven",
+        "source": "https://polyhaven.com/a/lythwood_room",
+        "license": "CC0",
+        "licenseUrl": "https://polyhaven.com/license",
+        "yaw": -1.5707963267948966
+      },
+      {
+        "file": "pano-villa-view-3.jpg",
+        "caption": "Ракурс 3",
+        "author": "Poly Haven",
+        "source": "https://polyhaven.com/a/lythwood_room",
+        "license": "CC0",
+        "licenseUrl": "https://polyhaven.com/license",
+        "yaw": -3.141592653589793
+      },
+      {
+        "file": "pano-villa-view-4.jpg",
+        "caption": "Шкаф и окно",
+        "author": "Poly Haven",
+        "source": "https://polyhaven.com/a/lythwood_room",
+        "license": "CC0",
+        "licenseUrl": "https://polyhaven.com/license",
+        "yaw": -4.71238898038469
+      }
+    ],
+    "camera": [
+      0,
+      0,
+      0
+    ],
+    "target": [
+      0,
+      0,
+      -1
+    ],
+    "polygon": [
+      [
+        -1,
+        -1
+      ],
+      [
+        1,
+        -1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        -1,
+        1
+      ]
+    ],
+    "source": "https://polyhaven.com/a/lythwood_room",
+    "products": [
+      {
+        "id": "villa",
+        "objectId": "wardrobe",
+        "file": "detail-villa-1.jpg",
+        "position": [
+          -11.2599,
+          0.5888,
+          4.107
+        ],
+        "uv": [
+          0.4443359375,
+          0.484375
+        ],
+        "scene": "villa",
+        "object": "Белый шкаф",
+        "name": "Шкаф София, 2 двери и 2 ящика",
+        "price": 16699,
+        "store": "Hoff",
+        "spec": "80×220×52 см, матовый белый ЛДСП, золотые ручки",
+        "url": "https://hoff.ru/catalog/spalnya/shkafy_dlya_spalni/shkafy_raspashnye/shkaf_sofiya_id10898066/?articul=80772359"
+      },
+      {
+        "id": "villa",
+        "objectId": "lamp",
+        "file": "detail-villa-2.jpg",
+        "position": [
+          7.8261,
+          -0.6623,
+          9.0727
+        ],
+        "uv": [
+          0.13671875,
+          0.517578125
+        ],
+        "scene": "villa",
+        "object": "Настольная лампа",
+        "name": "Ness E14",
+        "price": 1999,
+        "store": "Hoff",
+        "spec": "20×26×20 см, керамическое основание, бежевый тканевый абажур, E14",
+        "url": "https://hoff.ru/catalog/tovary_dlya_doma/osveschenie/nastolnye_lampy/dekorativnye/lampa_nastolnaya_ness_id208021/?articul=80104352"
+      },
+      {
+        "id": "villa",
+        "objectId": "bed",
+        "file": "detail-villa-3.jpg",
+        "position": [
+          8.7705,
+          -5.7216,
+          5.8602
+        ],
+        "uv": [
+          0.09375,
+          0.658203125
+        ],
+        "scene": "villa",
+        "object": "Кровать",
+        "name": "Эстери 1, белый античный",
+        "price": 14999,
+        "store": "Hoff",
+        "spec": "160×200 см, массив дерева, основание включено, матрас отдельно",
+        "url": "https://hoff.ru/catalog/spalnya/krovati/krovati_bez_podemnogo_mehanizma/krovat_bez_podyemnogo_mekhanizma_esteri_1_id8826165/?articul=80540542"
+      }
+    ],
+    "startYaw": -2.293362637120549,
+    "startPitch": -0.14
+  },
+  {
+    "id": "japandi",
+    "pano": "pano-japandi.jpg",
+    "referenceName": "Glasshouse Interior",
+    "desc": "Фотосфера: Glasshouse Interior · Интерьер с панорамным остеклением",
+    "photos": [
+      {
+        "file": "pano-japandi-view-3.jpg",
+        "caption": "Спальная зона",
+        "author": "Poly Haven",
+        "source": "https://polyhaven.com/a/glasshouse_interior",
+        "license": "CC0",
+        "licenseUrl": "https://polyhaven.com/license",
+        "yaw": -3.141592653589793
+      },
+      {
+        "file": "pano-japandi-view-1.jpg",
+        "caption": "Обеденный стол",
+        "author": "Poly Haven",
+        "source": "https://polyhaven.com/a/glasshouse_interior",
+        "license": "CC0",
+        "licenseUrl": "https://polyhaven.com/license",
+        "yaw": -6.283185307179586
+      },
+      {
+        "file": "pano-japandi-view-2.jpg",
+        "caption": "Кухня",
+        "author": "Poly Haven",
+        "source": "https://polyhaven.com/a/glasshouse_interior",
+        "license": "CC0",
+        "licenseUrl": "https://polyhaven.com/license",
+        "yaw": -1.5707963267948966
+      }
+    ],
+    "allPhotos": [
+      {
+        "file": "pano-japandi-view-1.jpg",
+        "caption": "Обеденный стол",
+        "author": "Poly Haven",
+        "source": "https://polyhaven.com/a/glasshouse_interior",
+        "license": "CC0",
+        "licenseUrl": "https://polyhaven.com/license",
+        "yaw": -6.283185307179586
+      },
+      {
+        "file": "pano-japandi-view-2.jpg",
+        "caption": "Кухня",
+        "author": "Poly Haven",
+        "source": "https://polyhaven.com/a/glasshouse_interior",
+        "license": "CC0",
+        "licenseUrl": "https://polyhaven.com/license",
+        "yaw": -1.5707963267948966
+      },
+      {
+        "file": "pano-japandi-view-3.jpg",
+        "caption": "Спальная зона",
+        "author": "Poly Haven",
+        "source": "https://polyhaven.com/a/glasshouse_interior",
+        "license": "CC0",
+        "licenseUrl": "https://polyhaven.com/license",
+        "yaw": -3.141592653589793
+      },
+      {
+        "file": "pano-japandi-view-4.jpg",
+        "caption": "Ракурс 4",
+        "author": "Poly Haven",
+        "source": "https://polyhaven.com/a/glasshouse_interior",
+        "license": "CC0",
+        "licenseUrl": "https://polyhaven.com/license",
+        "yaw": -4.71238898038469
+      }
+    ],
+    "camera": [
+      0,
+      0,
+      0
+    ],
+    "target": [
+      0,
+      0,
+      -1
+    ],
+    "polygon": [
+      [
+        -1,
+        -1
+      ],
+      [
+        1,
+        -1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        -1,
+        1
+      ]
+    ],
+    "source": "https://polyhaven.com/a/glasshouse_interior",
+    "products": [
+      {
+        "id": "japandi",
+        "objectId": "bed",
+        "file": "detail-japandi-1.jpg",
+        "position": [
+          -9.7698,
+          -5.7216,
+          3.9767
+        ],
+        "uv": [
+          0.4384765625,
+          0.658203125
+        ],
+        "scene": "japandi",
+        "object": "Кровать",
+        "name": "Аврора, белый/ателье светлый",
+        "price": 12999,
+        "store": "Hoff",
+        "spec": "Спальное место 160×200 см, габариты 166×85,5×206,4 см, ЛДСП, матрас отдельно",
+        "url": "https://hoff.ru/catalog/spalnya/krovati/krovati_bez_podemnogo_mehanizma/krovat_avrora_id10853052/?articul=80731016"
+      },
+      {
+        "id": "japandi",
+        "objectId": "table",
+        "file": "detail-japandi-2.jpg",
+        "position": [
+          4.0102,
+          -3.9733,
+          -10.5892
+        ],
+        "uv": [
+          0.8076171875,
+          0.607421875
+        ],
+        "scene": "japandi",
+        "object": "Обеденный стол",
+        "name": "DSW Эйдж Лайт, натуральный дуб",
+        "price": 25199,
+        "store": "Hoff",
+        "spec": "120×75×80 см, массив ольхи и шпон дуба, металлическое чёрное основание",
+        "url": "https://hoff.ru/catalog/kuhnya/obedennye_gruppy/kuhonnye_stoly/stol_obedennyy_dsw_eydzh_layt_id10344913/?articul=80636414"
+      },
+      {
+        "id": "japandi",
+        "objectId": "cabinet",
+        "file": "detail-japandi-3.jpg",
+        "position": [
+          10.5064,
+          -2.9871,
+          -4.9692
+        ],
+        "uv": [
+          0.9296875,
+          0.580078125
+        ],
+        "scene": "japandi",
+        "object": "Кухонный шкаф",
+        "name": "Campana Home Синий Гладкий, 1 дверь",
+        "price": 13490,
+        "store": "Campana Home",
+        "spec": "60×87×55 см, корпус ДСП, фасад МДФ 19 мм эмаль, регулируемые ножки, без столешницы",
+        "url": "https://campana-home.ru/catalog/p/6815555664.html"
+      }
+    ],
+    "startYaw": -4.322831491339555,
+    "startPitch": -0.28
+  },
+  {
+    "id": "light-classic",
+    "pano": "pano-light-classic.jpg",
+    "referenceName": "Cayley Interior",
+    "desc": "Фотосфера: Cayley Interior · Гостиная-столовая с естественным светом",
+    "photos": [
+      {
+        "file": "pano-light-classic-view-3.jpg",
+        "caption": "Обеденная зона",
+        "author": "Poly Haven",
+        "source": "https://polyhaven.com/a/cayley_interior",
+        "license": "CC0",
+        "licenseUrl": "https://polyhaven.com/license",
+        "yaw": -3.141592653589793
+      },
+      {
+        "file": "pano-light-classic-view-2.jpg",
+        "caption": "Кухня и холл",
+        "author": "Poly Haven",
+        "source": "https://polyhaven.com/a/cayley_interior",
+        "license": "CC0",
+        "licenseUrl": "https://polyhaven.com/license",
+        "yaw": -1.5707963267948966
+      },
+      {
+        "file": "pano-light-classic-view-4.jpg",
+        "caption": "Панорамный вид",
+        "author": "Poly Haven",
+        "source": "https://polyhaven.com/a/cayley_interior",
+        "license": "CC0",
+        "licenseUrl": "https://polyhaven.com/license",
+        "yaw": -4.71238898038469
+      }
+    ],
+    "allPhotos": [
+      {
+        "file": "pano-light-classic-view-1.jpg",
+        "caption": "Ракурс 1",
+        "author": "Poly Haven",
+        "source": "https://polyhaven.com/a/cayley_interior",
+        "license": "CC0",
+        "licenseUrl": "https://polyhaven.com/license",
+        "yaw": -6.283185307179586
+      },
+      {
+        "file": "pano-light-classic-view-2.jpg",
+        "caption": "Кухня и холл",
+        "author": "Poly Haven",
+        "source": "https://polyhaven.com/a/cayley_interior",
+        "license": "CC0",
+        "licenseUrl": "https://polyhaven.com/license",
+        "yaw": -1.5707963267948966
+      },
+      {
+        "file": "pano-light-classic-view-3.jpg",
+        "caption": "Обеденная зона",
+        "author": "Poly Haven",
+        "source": "https://polyhaven.com/a/cayley_interior",
+        "license": "CC0",
+        "licenseUrl": "https://polyhaven.com/license",
+        "yaw": -3.141592653589793
+      },
+      {
+        "file": "pano-light-classic-view-4.jpg",
+        "caption": "Панорамный вид",
+        "author": "Poly Haven",
+        "source": "https://polyhaven.com/a/cayley_interior",
+        "license": "CC0",
+        "licenseUrl": "https://polyhaven.com/license",
+        "yaw": -4.71238898038469
+      }
+    ],
+    "camera": [
+      0,
+      0,
+      0
+    ],
+    "target": [
+      0,
+      0,
+      -1
+    ],
+    "polygon": [
+      [
+        -1,
+        -1
+      ],
+      [
+        1,
+        -1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        -1,
+        1
+      ]
+    ],
+    "source": "https://polyhaven.com/a/cayley_interior",
+    "products": [
+      {
+        "id": "light-classic",
+        "objectId": "table",
+        "file": "detail-light-classic-1.jpg",
+        "position": [
+          5.7714,
+          -3.5538,
+          9.9026
+        ],
+        "uv": [
+          0.166015625,
+          0.595703125
+        ],
+        "scene": "light-classic",
+        "object": "Обеденный стол",
+        "name": "WOODVILLE АВИЛЛА 150, тёмный орех",
+        "price": 64900,
+        "store": "СтулСтол.Ру",
+        "spec": "150×110×77 см, раздвижной до 200 см, массив бука, натуральный шпон",
+        "url": "https://www.stulstol.ru/avilla-orekh-temnyy-wv/"
+      },
+      {
+        "id": "light-classic",
+        "objectId": "chair",
+        "file": "detail-light-classic-2.jpg",
+        "position": [
+          0.8859,
+          -7.8937,
+          8.9947
+        ],
+        "uv": [
+          0.234375,
+          0.728515625
+        ],
+        "scene": "light-classic",
+        "object": "Тёмный стул",
+        "name": "Стул Классика, тёмный орех",
+        "price": 9999,
+        "store": "Hoff",
+        "spec": "41×83,1×42 см, массив берёзы, высота сиденья 46 см",
+        "url": "https://hoff.ru/catalog/kuhnya/obedennye_gruppy/kuhonnye_stulya/stul_klassika_id634752/?articul=80267637"
+      },
+      {
+        "id": "light-classic",
+        "objectId": "curtains",
+        "file": "detail-light-classic-3.jpg",
+        "position": [
+          -5.7108,
+          -0.7358,
+          10.5283
+        ],
+        "uv": [
+          0.3291015625,
+          0.51953125
+        ],
+        "scene": "light-classic",
+        "object": "Шторы",
+        "name": "HOFF Батик, бежевый",
+        "price": 2999,
+        "store": "Hoff",
+        "spec": "145×300 см, 100% лён, универсальная лента, 1 полотно",
+        "url": "https://hoff.ru/catalog/tovary_dlya_doma/shtory/gotovye_shtory/gotovye_shtory/shtora_batik_id10936336/?articul=80727192"
+      }
+    ],
+    "startYaw": -2.73318560862312,
+    "startPitch": -0.24
+  },
+  {
+    "id": "bath",
+    "pano": "pano-bath.jpg",
+    "referenceName": "Modern Bathroom",
+    "desc": "Фотосфера: Modern Bathroom · Современный санузел",
+    "photos": [
+      {
+        "file": "pano-bath-view-2.jpg",
+        "caption": "Умывальник и отделка",
+        "author": "Adrian Kubasa",
+        "source": "https://polyhaven.com/a/modern_bathroom",
+        "license": "CC0",
+        "licenseUrl": "https://polyhaven.com/license",
+        "yaw": -1.5707963267948966
+      },
+      {
+        "file": "pano-bath-view-4.jpg",
+        "caption": "Ванна у окна",
+        "author": "Adrian Kubasa",
+        "source": "https://polyhaven.com/a/modern_bathroom",
+        "license": "CC0",
+        "licenseUrl": "https://polyhaven.com/license",
+        "yaw": -4.71238898038469
+      },
+      {
+        "file": "pano-bath-view-3.jpg",
+        "caption": "Душевая зона",
+        "author": "Adrian Kubasa",
+        "source": "https://polyhaven.com/a/modern_bathroom",
+        "license": "CC0",
+        "licenseUrl": "https://polyhaven.com/license",
+        "yaw": -3.141592653589793
+      }
+    ],
+    "allPhotos": [
+      {
+        "file": "pano-bath-view-1.jpg",
+        "caption": "Ракурс 1",
+        "author": "Adrian Kubasa",
+        "source": "https://polyhaven.com/a/modern_bathroom",
+        "license": "CC0",
+        "licenseUrl": "https://polyhaven.com/license",
+        "yaw": -6.283185307179586
+      },
+      {
+        "file": "pano-bath-view-2.jpg",
+        "caption": "Умывальник и отделка",
+        "author": "Adrian Kubasa",
+        "source": "https://polyhaven.com/a/modern_bathroom",
+        "license": "CC0",
+        "licenseUrl": "https://polyhaven.com/license",
+        "yaw": -1.5707963267948966
+      },
+      {
+        "file": "pano-bath-view-3.jpg",
+        "caption": "Душевая зона",
+        "author": "Adrian Kubasa",
+        "source": "https://polyhaven.com/a/modern_bathroom",
+        "license": "CC0",
+        "licenseUrl": "https://polyhaven.com/license",
+        "yaw": -3.141592653589793
+      },
+      {
+        "file": "pano-bath-view-4.jpg",
+        "caption": "Ванна у окна",
+        "author": "Adrian Kubasa",
+        "source": "https://polyhaven.com/a/modern_bathroom",
+        "license": "CC0",
+        "licenseUrl": "https://polyhaven.com/license",
+        "yaw": -4.71238898038469
+      }
+    ],
+    "camera": [
+      0,
+      0,
+      0
+    ],
+    "target": [
+      0,
+      0,
+      -1
+    ],
+    "polygon": [
+      [
+        -1,
+        -1
+      ],
+      [
+        1,
+        -1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        -1,
+        1
+      ]
+    ],
+    "source": "https://polyhaven.com/a/modern_bathroom",
+    "startYaw": -1.82212373908208,
+    "startPitch": -0.09,
+    "products": [
+      {
+        "name": "Grohe Euroeco 23262001, хром",
+        "price": 7995,
+        "unit": "шт.",
+        "store": "Сантехника-Тут",
+        "spec": "Латунь, рычажный, высота 16,2 см, излив 8,2×10,3 см, керамический картридж",
+        "url": "https://santehnika-tut.ru/product/smesitel-dlya-rakoviny-grohe-euroeco-23262001-tsvet-khrom/",
+        "object": "Смеситель",
+        "file": "detail-bath-1.jpg",
+        "position": [
+          11.8593,
+          -1.4689,
+          1.0946
+        ],
+        "kind": "product"
+      },
+      {
+        "name": "Керамин Мегаполис 1С тип-1",
+        "price": 868,
+        "unit": "м²",
+        "store": "Плитка на дом",
+        "spec": "30×60 см, светло-серая, матовая керамика, 1,44 м²/упак.; минимальный заказ магазина 10 000 ₽",
+        "url": "https://www.plitkanadom.ru/collections/belorusskaya-plitka/keramin/megapolis/keramin-megapolis-1s-tip-1-nastennaya-plitka-svetlo-seraya-30kh60",
+        "object": "Настенная плитка",
+        "file": "detail-bath-2.jpg",
+        "position": [
+          5.0179,
+          -1.615,
+          10.7802
+        ],
+        "kind": "product"
+      },
+      {
+        "name": "Отделка подиума",
+        "spec": "Ванна установлена в облицованном серой плиткой подиуме. При повторении такой конструкции нужно предусмотреть доступ к коммуникациям. Размеры и материалы по снимку не определяются.",
+        "object": "Ванна и подиум",
+        "file": "detail-bath-3.jpg",
+        "position": [
+          -9.3559,
+          -6.8494,
+          3.0908
+        ],
+        "kind": "info"
+      }
+    ]
+  },
+  {
+    "id": "kitchen",
+    "pano": "pano-kitchen.jpg",
+    "referenceName": "Kiara Interior",
+    "desc": "Фотосфера: Kiara Interior · Кухня-гостиная",
+    "photos": [
+      {
+        "file": "pano-kitchen-view-2.jpg",
+        "caption": "Кухня и барная зона",
+        "author": "Greg Zaal",
+        "source": "https://polyhaven.com/a/kiara_interior",
+        "license": "CC0",
+        "licenseUrl": "https://polyhaven.com/license",
+        "yaw": -1.5707963267948966
+      },
+      {
+        "file": "pano-kitchen-view-4.jpg",
+        "caption": "Диван и окно",
+        "author": "Greg Zaal",
+        "source": "https://polyhaven.com/a/kiara_interior",
+        "license": "CC0",
+        "licenseUrl": "https://polyhaven.com/license",
+        "yaw": -4.71238898038469
+      },
+      {
+        "file": "pano-kitchen-view-3.jpg",
+        "caption": "Тумба и проход",
+        "author": "Greg Zaal",
+        "source": "https://polyhaven.com/a/kiara_interior",
+        "license": "CC0",
+        "licenseUrl": "https://polyhaven.com/license",
+        "yaw": -3.141592653589793
+      }
+    ],
+    "allPhotos": [
+      {
+        "file": "pano-kitchen-view-1.jpg",
+        "caption": "Ракурс 1",
+        "author": "Greg Zaal",
+        "source": "https://polyhaven.com/a/kiara_interior",
+        "license": "CC0",
+        "licenseUrl": "https://polyhaven.com/license",
+        "yaw": -6.283185307179586
+      },
+      {
+        "file": "pano-kitchen-view-2.jpg",
+        "caption": "Кухня и барная зона",
+        "author": "Greg Zaal",
+        "source": "https://polyhaven.com/a/kiara_interior",
+        "license": "CC0",
+        "licenseUrl": "https://polyhaven.com/license",
+        "yaw": -1.5707963267948966
+      },
+      {
+        "file": "pano-kitchen-view-3.jpg",
+        "caption": "Тумба и проход",
+        "author": "Greg Zaal",
+        "source": "https://polyhaven.com/a/kiara_interior",
+        "license": "CC0",
+        "licenseUrl": "https://polyhaven.com/license",
+        "yaw": -3.141592653589793
+      },
+      {
+        "file": "pano-kitchen-view-4.jpg",
+        "caption": "Диван и окно",
+        "author": "Greg Zaal",
+        "source": "https://polyhaven.com/a/kiara_interior",
+        "license": "CC0",
+        "licenseUrl": "https://polyhaven.com/license",
+        "yaw": -4.71238898038469
+      }
+    ],
+    "camera": [
+      0,
+      0,
+      0
+    ],
+    "target": [
+      0,
+      0,
+      -1
+    ],
+    "polygon": [
+      [
+        -1,
+        -1
+      ],
+      [
+        1,
+        -1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        -1,
+        1
+      ]
+    ],
+    "source": "https://polyhaven.com/a/kiara_interior",
+    "startYaw": -7.476990515543707,
+    "startPitch": -0.09,
+    "products": [
+      {
+        "name": "Олика Дако, дуб светлый",
+        "price": 5720,
+        "unit": "шт.",
+        "store": "Hoff",
+        "spec": "80×72×35,6 см, матовый фасад ЛДСП, белый корпус, без столешницы",
+        "url": "https://hoff.ru/catalog/kuhnya/kuhonnie_shkafi/napolnye/shkaf_napolnyy_olika_id11503356/?articul=18872773",
+        "object": "Кухонный шкаф",
+        "file": "detail-kitchen-1.jpg",
+        "position": [
+          10.7907,
+          -1.979,
+          -4.8626
+        ],
+        "kind": "product"
+      },
+      {
+        "name": "Деревянные балки и плетёная обшивка",
+        "spec": "По фото видны арочные балки и плетёное покрытие между ними. Для новой отделки потребуются обмеры, а также проверка конструкций и креплений.",
+        "object": "Сводчатый потолок",
+        "file": "detail-kitchen-2.jpg",
+        "position": [
+          -7.5221,
+          9.2292,
+          1.4962
+        ],
+        "kind": "info"
+      },
+      {
+        "name": "AXIMA Hannover светло-бежевый",
+        "price": 1863,
+        "unit": "м²",
+        "store": "Дисконт-Комплект",
+        "spec": "60×60×1 см, матовый ректифицированный керамогранит под камень, 1,44 м²/упак.",
+        "url": "https://diskont-komplekt.ru/keramogranit/axima/keramogranit-axima-hannover-light-beige-60x60/",
+        "object": "Напольная плитка",
+        "file": "detail-kitchen-3.jpg",
+        "position": [
+          -1.2357,
+          -7.726,
+          9.0985
+        ],
+        "kind": "product"
+      }
+    ]
+  },
+  {
+    "id": "classic",
+    "pano": "pano-classic.jpg",
+    "referenceName": "Combination Room",
+    "desc": "Фотосфера: Combination Room · Классическая гостиная",
+    "photos": [
+      {
+        "file": "pano-classic-view-3.jpg",
+        "caption": "Классическая гостиная",
+        "author": "Sergej Majboroda",
+        "source": "https://polyhaven.com/a/combination_room",
+        "license": "CC0",
+        "licenseUrl": "https://polyhaven.com/license",
+        "yaw": -3.141592653589793
+      },
+      {
+        "file": "pano-classic-view-2.jpg",
+        "caption": "Декоративный паркет",
+        "author": "Sergej Majboroda",
+        "source": "https://polyhaven.com/a/combination_room",
+        "license": "CC0",
+        "licenseUrl": "https://polyhaven.com/license",
+        "yaw": -1.5707963267948966
+      },
+      {
+        "file": "pano-classic-view-4.jpg",
+        "caption": "Оконный декор",
+        "author": "Sergej Majboroda",
+        "source": "https://polyhaven.com/a/combination_room",
+        "license": "CC0",
+        "licenseUrl": "https://polyhaven.com/license",
+        "yaw": -4.71238898038469
+      }
+    ],
+    "allPhotos": [
+      {
+        "file": "pano-classic-view-1.jpg",
+        "caption": "Ракурс 1",
+        "author": "Sergej Majboroda",
+        "source": "https://polyhaven.com/a/combination_room",
+        "license": "CC0",
+        "licenseUrl": "https://polyhaven.com/license",
+        "yaw": -6.283185307179586
+      },
+      {
+        "file": "pano-classic-view-2.jpg",
+        "caption": "Декоративный паркет",
+        "author": "Sergej Majboroda",
+        "source": "https://polyhaven.com/a/combination_room",
+        "license": "CC0",
+        "licenseUrl": "https://polyhaven.com/license",
+        "yaw": -1.5707963267948966
+      },
+      {
+        "file": "pano-classic-view-3.jpg",
+        "caption": "Классическая гостиная",
+        "author": "Sergej Majboroda",
+        "source": "https://polyhaven.com/a/combination_room",
+        "license": "CC0",
+        "licenseUrl": "https://polyhaven.com/license",
+        "yaw": -3.141592653589793
+      },
+      {
+        "file": "pano-classic-view-4.jpg",
+        "caption": "Оконный декор",
+        "author": "Sergej Majboroda",
+        "source": "https://polyhaven.com/a/combination_room",
+        "license": "CC0",
+        "licenseUrl": "https://polyhaven.com/license",
+        "yaw": -4.71238898038469
+      }
+    ],
+    "camera": [
+      0,
+      0,
+      0
+    ],
+    "target": [
+      0,
+      0,
+      -1
+    ],
+    "polygon": [
+      [
+        -1,
+        -1
+      ],
+      [
+        1,
+        -1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        -1,
+        1
+      ]
+    ],
+    "source": "https://polyhaven.com/a/combination_room",
+    "startYaw": -7.13141532364883,
+    "startPitch": -0.12,
+    "products": [
+      {
+        "name": "Гауди, бежевое",
+        "price": 12999,
+        "unit": "шт.",
+        "store": "Hoff",
+        "spec": "76×90×85 см, рогожка, ППУ, подлокотники, нагрузка 90 кг",
+        "url": "https://hoff.ru/catalog/gostinaya/kresla/kreslo_gaudi_id8595753/?articul=80524872",
+        "object": "Классическое кресло",
+        "file": "detail-classic-1.jpg",
+        "position": [
+          7.4339,
+          -6.6668,
+          -6.6551
+        ],
+        "kind": "product"
+      },
+      {
+        "name": "Декоративная раскладка",
+        "spec": "На полу виден рисунок из деревянных геометрических вставок. При реставрации такой раскладки важно сохранить направление деталей и рисунок на стыках. Порода дерева не подтверждена.",
+        "object": "Паркет",
+        "file": "detail-classic-2.jpg",
+        "position": [
+          -5.7583,
+          -10.5128,
+          -0.5671
+        ],
+        "kind": "info"
+      },
+      {
+        "name": "HOFF Батик, бежевый",
+        "price": 2999,
+        "unit": "шт.",
+        "store": "Hoff",
+        "spec": "145×300 см, 100% лён, универсальная лента, 1 полотно; аналог по цвету, не по конструкции ламбрекена",
+        "url": "https://hoff.ru/catalog/tovary_dlya_doma/shtory/gotovye_shtory/gotovye_shtory/shtora_batik_id10936336/?articul=80727192",
+        "object": "Оконный декор",
+        "file": "detail-classic-3.jpg",
+        "position": [
+          -5.8927,
+          7.8381,
+          -6.9167
+        ],
+        "kind": "product"
+      }
+    ]
+  },
+  {
+    "id": "minimal",
+    "pano": "pano-minimal.jpg",
+    "referenceName": "Lebombo",
+    "desc": "Фотосфера: Lebombo · Светлая комната с открытой планировкой",
+    "photos": [
+      {
+        "file": "pano-minimal-view-1.jpg",
+        "caption": "Окно и светлый пол",
+        "author": "Greg Zaal",
+        "source": "https://polyhaven.com/a/lebombo",
+        "license": "CC0",
+        "licenseUrl": "https://polyhaven.com/license",
+        "yaw": -6.283185307179586
+      },
+      {
+        "file": "pano-minimal-view-3.jpg",
+        "caption": "Межкомнатные проёмы",
+        "author": "Greg Zaal",
+        "source": "https://polyhaven.com/a/lebombo",
+        "license": "CC0",
+        "licenseUrl": "https://polyhaven.com/license",
+        "yaw": -3.141592653589793
+      },
+      {
+        "file": "pano-minimal-view-4.jpg",
+        "caption": "Вход и стены",
+        "author": "Greg Zaal",
+        "source": "https://polyhaven.com/a/lebombo",
+        "license": "CC0",
+        "licenseUrl": "https://polyhaven.com/license",
+        "yaw": -4.71238898038469
+      }
+    ],
+    "allPhotos": [
+      {
+        "file": "pano-minimal-view-1.jpg",
+        "caption": "Окно и светлый пол",
+        "author": "Greg Zaal",
+        "source": "https://polyhaven.com/a/lebombo",
+        "license": "CC0",
+        "licenseUrl": "https://polyhaven.com/license",
+        "yaw": -6.283185307179586
+      },
+      {
+        "file": "pano-minimal-view-2.jpg",
+        "caption": "Ракурс 2",
+        "author": "Greg Zaal",
+        "source": "https://polyhaven.com/a/lebombo",
+        "license": "CC0",
+        "licenseUrl": "https://polyhaven.com/license",
+        "yaw": -1.5707963267948966
+      },
+      {
+        "file": "pano-minimal-view-3.jpg",
+        "caption": "Межкомнатные проёмы",
+        "author": "Greg Zaal",
+        "source": "https://polyhaven.com/a/lebombo",
+        "license": "CC0",
+        "licenseUrl": "https://polyhaven.com/license",
+        "yaw": -3.141592653589793
+      },
+      {
+        "file": "pano-minimal-view-4.jpg",
+        "caption": "Вход и стены",
+        "author": "Greg Zaal",
+        "source": "https://polyhaven.com/a/lebombo",
+        "license": "CC0",
+        "licenseUrl": "https://polyhaven.com/license",
+        "yaw": -4.71238898038469
+      }
+    ],
+    "camera": [
+      0,
+      0,
+      0
+    ],
+    "target": [
+      0,
+      0,
+      -1
+    ],
+    "polygon": [
+      [
+        -1,
+        -1
+      ],
+      [
+        1,
+        -1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        -1,
+        1
+      ]
+    ],
+    "source": "https://polyhaven.com/a/lebombo",
+    "startYaw": -5.277875658030853,
+    "startPitch": -0.2,
+    "products": [
+      {
+        "name": "Loc Floor PLUS Дуб горный светлый",
+        "price": 1549,
+        "unit": "м²",
+        "store": "Флор Плюс, Екатеринбург",
+        "spec": "1200×190×8 мм, 33 класс, фаска, 1,59 м² в упаковке",
+        "url": "https://www.floorplus-shop.ru/catalog/laminat/laminat-quick-step-locfloor-dub-gornyy-svetlyy/",
+        "object": "Светлый пол",
+        "file": "detail-minimal-1.jpg",
+        "position": [
+          -6.2825,
+          -9.5053,
+          -3.7656
+        ],
+        "kind": "product"
+      },
+      {
+        "name": "Ровная светлая отделка",
+        "spec": "На снимке гладкие светлые стены и деревянный плинтус. В такой комнате боковой свет особенно подчёркивает неровности, поэтому важны подготовка и проверка поверхности.",
+        "object": "Стены под покраску",
+        "file": "detail-minimal-2.jpg",
+        "position": [
+          0.5128,
+          1.1762,
+          -11.9312
+        ],
+        "kind": "info"
+      }
+    ]
+  },
+  {
+    "id": "attic",
+    "pano": "pano-attic.jpg",
+    "referenceName": "Pine Attic",
+    "desc": "Фотосфера: Pine Attic · Мансарда с деревянной отделкой",
+    "photos": [
+      {
+        "file": "pano-attic-view-2.jpg",
+        "caption": "Общий вид мансарды",
+        "author": "Sergej Majboroda",
+        "source": "https://polyhaven.com/a/pine_attic",
+        "license": "CC0",
+        "licenseUrl": "https://polyhaven.com/license",
+        "yaw": -1.5707963267948966
+      },
+      {
+        "file": "pano-attic-view-4.jpg",
+        "caption": "Мансардные окна",
+        "author": "Sergej Majboroda",
+        "source": "https://polyhaven.com/a/pine_attic",
+        "license": "CC0",
+        "licenseUrl": "https://polyhaven.com/license",
+        "yaw": -4.71238898038469
+      },
+      {
+        "file": "pano-attic-view-3.jpg",
+        "caption": "Деревянные балки",
+        "author": "Sergej Majboroda",
+        "source": "https://polyhaven.com/a/pine_attic",
+        "license": "CC0",
+        "licenseUrl": "https://polyhaven.com/license",
+        "yaw": -3.141592653589793
+      }
+    ],
+    "allPhotos": [
+      {
+        "file": "pano-attic-view-1.jpg",
+        "caption": "Ракурс 1",
+        "author": "Sergej Majboroda",
+        "source": "https://polyhaven.com/a/pine_attic",
+        "license": "CC0",
+        "licenseUrl": "https://polyhaven.com/license",
+        "yaw": -6.283185307179586
+      },
+      {
+        "file": "pano-attic-view-2.jpg",
+        "caption": "Общий вид мансарды",
+        "author": "Sergej Majboroda",
+        "source": "https://polyhaven.com/a/pine_attic",
+        "license": "CC0",
+        "licenseUrl": "https://polyhaven.com/license",
+        "yaw": -1.5707963267948966
+      },
+      {
+        "file": "pano-attic-view-3.jpg",
+        "caption": "Деревянные балки",
+        "author": "Sergej Majboroda",
+        "source": "https://polyhaven.com/a/pine_attic",
+        "license": "CC0",
+        "licenseUrl": "https://polyhaven.com/license",
+        "yaw": -3.141592653589793
+      },
+      {
+        "file": "pano-attic-view-4.jpg",
+        "caption": "Мансардные окна",
+        "author": "Sergej Majboroda",
+        "source": "https://polyhaven.com/a/pine_attic",
+        "license": "CC0",
+        "licenseUrl": "https://polyhaven.com/license",
+        "yaw": -4.71238898038469
+      }
+    ],
+    "camera": [
+      0,
+      0,
+      0
+    ],
+    "target": [
+      0,
+      0,
+      -1
+    ],
+    "polygon": [
+      [
+        -1,
+        -1
+      ],
+      [
+        1,
+        -1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        -1,
+        1
+      ]
+    ],
+    "source": "https://polyhaven.com/a/pine_attic",
+    "startYaw": -4.9637163926718735,
+    "startPitch": 0.13,
+    "products": [
+      {
+        "name": "Евровагонка сосна, класс А",
+        "price": 510,
+        "unit": "м²",
+        "store": "Лидер Лес",
+        "spec": "12,5×96×3000 мм, без покраски, 10 шт. = 2,88 м² в пачке",
+        "url": "https://lider-les.ru/katalog/evrovagonka-iz-sosny/evrovagonka-iz-sosny-klass-a-12-5x96x3000-mm/",
+        "object": "Деревянная обшивка",
+        "file": "detail-attic-1.jpg",
+        "position": [
+          -9.1735,
+          7.726,
+          -0.3943
+        ],
+        "kind": "product"
+      },
+      {
+        "name": "Velux GLL 1061 MK06",
+        "price": 28900,
+        "unit": "шт.",
+        "store": "Дом Кровли, Екатеринбург",
+        "spec": "78×118 см, клеёная сосна, двухкамерный стеклопакет, открытие по центральной оси",
+        "url": "https://domkrovli66.ru/shop/mansardnye-okna/mansardnye-okna-velux/mansardnoe-okno-velux-gll-1061-mk06-78kh118",
+        "object": "Мансардное окно",
+        "file": "detail-attic-2.jpg",
+        "position": [
+          -9.0858,
+          3.3422,
+          -7.0906
+        ],
+        "kind": "product"
+      }
+    ]
+  },
+  {
+    "id": "lounge",
+    "pano": "pano-lounge.jpg",
+    "referenceName": "Anniversary Lounge",
+    "desc": "Фотосфера: Anniversary Lounge · Гостиная с мягким светом",
+    "photos": [
+      {
+        "file": "pano-lounge-view-3.jpg",
+        "caption": "Мягкая мебель и окно",
+        "author": "Greg Zaal",
+        "source": "https://polyhaven.com/a/anniversary_lounge",
+        "license": "CC0",
+        "licenseUrl": "https://polyhaven.com/license",
+        "yaw": -3.141592653589793
+      },
+      {
+        "file": "pano-lounge-view-1.jpg",
+        "caption": "Зона отдыха",
+        "author": "Greg Zaal",
+        "source": "https://polyhaven.com/a/anniversary_lounge",
+        "license": "CC0",
+        "licenseUrl": "https://polyhaven.com/license",
+        "yaw": -6.283185307179586
+      },
+      {
+        "file": "pano-lounge-view-2.jpg",
+        "caption": "Общий вид гостиной",
+        "author": "Greg Zaal",
+        "source": "https://polyhaven.com/a/anniversary_lounge",
+        "license": "CC0",
+        "licenseUrl": "https://polyhaven.com/license",
+        "yaw": -1.5707963267948966
+      }
+    ],
+    "allPhotos": [
+      {
+        "file": "pano-lounge-view-1.jpg",
+        "caption": "Зона отдыха",
+        "author": "Greg Zaal",
+        "source": "https://polyhaven.com/a/anniversary_lounge",
+        "license": "CC0",
+        "licenseUrl": "https://polyhaven.com/license",
+        "yaw": -6.283185307179586
+      },
+      {
+        "file": "pano-lounge-view-2.jpg",
+        "caption": "Общий вид гостиной",
+        "author": "Greg Zaal",
+        "source": "https://polyhaven.com/a/anniversary_lounge",
+        "license": "CC0",
+        "licenseUrl": "https://polyhaven.com/license",
+        "yaw": -1.5707963267948966
+      },
+      {
+        "file": "pano-lounge-view-3.jpg",
+        "caption": "Мягкая мебель и окно",
+        "author": "Greg Zaal",
+        "source": "https://polyhaven.com/a/anniversary_lounge",
+        "license": "CC0",
+        "licenseUrl": "https://polyhaven.com/license",
+        "yaw": -3.141592653589793
+      },
+      {
+        "file": "pano-lounge-view-4.jpg",
+        "caption": "Ракурс 4",
+        "author": "Greg Zaal",
+        "source": "https://polyhaven.com/a/anniversary_lounge",
+        "license": "CC0",
+        "licenseUrl": "https://polyhaven.com/license",
+        "yaw": -4.71238898038469
+      }
+    ],
+    "camera": [
+      0,
+      0,
+      0
+    ],
+    "target": [
+      0,
+      0,
+      -1
+    ],
+    "polygon": [
+      [
+        -1,
+        -1
+      ],
+      [
+        1,
+        -1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        -1,
+        1
+      ]
+    ],
+    "source": "https://polyhaven.com/a/anniversary_lounge",
+    "startYaw": -5.7805304826052195,
+    "startPitch": -0.1,
+    "products": [
+      {
+        "name": "Фабио Fit, тёмно-зелёный",
+        "price": 53999,
+        "unit": "шт.",
+        "store": "Hoff",
+        "spec": "200×87×98 см, велюр, еврокнижка, независимый пружинный блок",
+        "url": "https://hoff.ru/catalog/gostinaya/divany/pryamye/divan_krovat_fabio_id9360267/?articul=80573497",
+        "object": "Зелёный диван",
+        "file": "detail-lounge-1.jpg",
+        "position": [
+          -6.6593,
+          -4.9972,
+          -8.6419
+        ],
+        "kind": "product"
+      },
+      {
+        "name": "Шторы и карниз",
+        "spec": "В комнате используются крупные текстильные портьеры с подхватами и ламбрекеном. При аналогичном оформлении учитывают ширину проёма, глубину карниза и доступ к оконным створкам.",
+        "object": "Оконное оформление",
+        "file": "detail-lounge-2.jpg",
+        "position": [
+          -8.6433,
+          2.1965,
+          8.0292
+        ],
+        "kind": "info"
+      }
+    ]
+  }
+]
