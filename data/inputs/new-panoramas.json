@@ -1,0 +1,614 @@
+[
+  {
+    "id": "bath",
+    "pano": "pano-bath.jpg",
+    "referenceName": "Modern Bathroom",
+    "desc": "Фотосфера: Modern Bathroom · Современный санузел",
+    "photos": [
+      {
+        "file": "pano-bath-view-1.jpg",
+        "caption": "Ракурс 1",
+        "author": "Adrian Kubasa",
+        "source": "https://polyhaven.com/a/modern_bathroom",
+        "license": "CC0",
+        "licenseUrl": "https://polyhaven.com/license",
+        "yaw": -6.283185307179586
+      },
+      {
+        "file": "pano-bath-view-2.jpg",
+        "caption": "Ракурс 2",
+        "author": "Adrian Kubasa",
+        "source": "https://polyhaven.com/a/modern_bathroom",
+        "license": "CC0",
+        "licenseUrl": "https://polyhaven.com/license",
+        "yaw": -1.5707963267948966
+      },
+      {
+        "file": "pano-bath-view-3.jpg",
+        "caption": "Ракурс 3",
+        "author": "Adrian Kubasa",
+        "source": "https://polyhaven.com/a/modern_bathroom",
+        "license": "CC0",
+        "licenseUrl": "https://polyhaven.com/license",
+        "yaw": -3.141592653589793
+      }
+    ],
+    "allPhotos": [
+      {
+        "file": "pano-bath-view-1.jpg",
+        "caption": "Ракурс 1",
+        "author": "Adrian Kubasa",
+        "source": "https://polyhaven.com/a/modern_bathroom",
+        "license": "CC0",
+        "licenseUrl": "https://polyhaven.com/license",
+        "yaw": -6.283185307179586
+      },
+      {
+        "file": "pano-bath-view-2.jpg",
+        "caption": "Ракурс 2",
+        "author": "Adrian Kubasa",
+        "source": "https://polyhaven.com/a/modern_bathroom",
+        "license": "CC0",
+        "licenseUrl": "https://polyhaven.com/license",
+        "yaw": -1.5707963267948966
+      },
+      {
+        "file": "pano-bath-view-3.jpg",
+        "caption": "Ракурс 3",
+        "author": "Adrian Kubasa",
+        "source": "https://polyhaven.com/a/modern_bathroom",
+        "license": "CC0",
+        "licenseUrl": "https://polyhaven.com/license",
+        "yaw": -3.141592653589793
+      },
+      {
+        "file": "pano-bath-view-4.jpg",
+        "caption": "Ракурс 4",
+        "author": "Adrian Kubasa",
+        "source": "https://polyhaven.com/a/modern_bathroom",
+        "license": "CC0",
+        "licenseUrl": "https://polyhaven.com/license",
+        "yaw": -4.71238898038469
+      }
+    ],
+    "camera": [
+      0,
+      0,
+      0
+    ],
+    "target": [
+      0,
+      0,
+      -1
+    ],
+    "polygon": [
+      [
+        -1,
+        -1
+      ],
+      [
+        1,
+        -1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        -1,
+        1
+      ]
+    ],
+    "source": "https://polyhaven.com/a/modern_bathroom"
+  },
+  {
+    "id": "kitchen",
+    "pano": "pano-kitchen.jpg",
+    "referenceName": "Kiara Interior",
+    "desc": "Фотосфера: Kiara Interior · Кухня-гостиная",
+    "photos": [
+      {
+        "file": "pano-kitchen-view-1.jpg",
+        "caption": "Ракурс 1",
+        "author": "Greg Zaal",
+        "source": "https://polyhaven.com/a/kiara_interior",
+        "license": "CC0",
+        "licenseUrl": "https://polyhaven.com/license",
+        "yaw": -6.283185307179586
+      },
+      {
+        "file": "pano-kitchen-view-2.jpg",
+        "caption": "Ракурс 2",
+        "author": "Greg Zaal",
+        "source": "https://polyhaven.com/a/kiara_interior",
+        "license": "CC0",
+        "licenseUrl": "https://polyhaven.com/license",
+        "yaw": -1.5707963267948966
+      },
+      {
+        "file": "pano-kitchen-view-3.jpg",
+        "caption": "Ракурс 3",
+        "author": "Greg Zaal",
+        "source": "https://polyhaven.com/a/kiara_interior",
+        "license": "CC0",
+        "licenseUrl": "https://polyhaven.com/license",
+        "yaw": -3.141592653589793
+      }
+    ],
+    "allPhotos": [
+      {
+        "file": "pano-kitchen-view-1.jpg",
+        "caption": "Ракурс 1",
+        "author": "Greg Zaal",
+        "source": "https://polyhaven.com/a/kiara_interior",
+        "license": "CC0",
+        "licenseUrl": "https://polyhaven.com/license",
+        "yaw": -6.283185307179586
+      },
+      {
+        "file": "pano-kitchen-view-2.jpg",
+        "caption": "Ракурс 2",
+        "author": "Greg Zaal",
+        "source": "https://polyhaven.com/a/kiara_interior",
+        "license": "CC0",
+        "licenseUrl": "https://polyhaven.com/license",
+        "yaw": -1.5707963267948966
+      },
+      {
+        "file": "pano-kitchen-view-3.jpg",
+        "caption": "Ракурс 3",
+        "author": "Greg Zaal",
+        "source": "https://polyhaven.com/a/kiara_interior",
+        "license": "CC0",
+        "licenseUrl": "https://polyhaven.com/license",
+        "yaw": -3.141592653589793
+      },
+      {
+        "file": "pano-kitchen-view-4.jpg",
+        "caption": "Ракурс 4",
+        "author": "Greg Zaal",
+        "source": "https://polyhaven.com/a/kiara_interior",
+        "license": "CC0",
+        "licenseUrl": "https://polyhaven.com/license",
+        "yaw": -4.71238898038469
+      }
+    ],
+    "camera": [
+      0,
+      0,
+      0
+    ],
+    "target": [
+      0,
+      0,
+      -1
+    ],
+    "polygon": [
+      [
+        -1,
+        -1
+      ],
+      [
+        1,
+        -1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        -1,
+        1
+      ]
+    ],
+    "source": "https://polyhaven.com/a/kiara_interior"
+  },
+  {
+    "id": "classic",
+    "pano": "pano-classic.jpg",
+    "referenceName": "Combination Room",
+    "desc": "Фотосфера: Combination Room · Классическая гостиная",
+    "photos": [
+      {
+        "file": "pano-classic-view-1.jpg",
+        "caption": "Ракурс 1",
+        "author": "Sergej Majboroda",
+        "source": "https://polyhaven.com/a/combination_room",
+        "license": "CC0",
+        "licenseUrl": "https://polyhaven.com/license",
+        "yaw": -6.283185307179586
+      },
+      {
+        "file": "pano-classic-view-2.jpg",
+        "caption": "Ракурс 2",
+        "author": "Sergej Majboroda",
+        "source": "https://polyhaven.com/a/combination_room",
+        "license": "CC0",
+        "licenseUrl": "https://polyhaven.com/license",
+        "yaw": -1.5707963267948966
+      },
+      {
+        "file": "pano-classic-view-3.jpg",
+        "caption": "Ракурс 3",
+        "author": "Sergej Majboroda",
+        "source": "https://polyhaven.com/a/combination_room",
+        "license": "CC0",
+        "licenseUrl": "https://polyhaven.com/license",
+        "yaw": -3.141592653589793
+      }
+    ],
+    "allPhotos": [
+      {
+        "file": "pano-classic-view-1.jpg",
+        "caption": "Ракурс 1",
+        "author": "Sergej Majboroda",
+        "source": "https://polyhaven.com/a/combination_room",
+        "license": "CC0",
+        "licenseUrl": "https://polyhaven.com/license",
+        "yaw": -6.283185307179586
+      },
+      {
+        "file": "pano-classic-view-2.jpg",
+        "caption": "Ракурс 2",
+        "author": "Sergej Majboroda",
+        "source": "https://polyhaven.com/a/combination_room",
+        "license": "CC0",
+        "licenseUrl": "https://polyhaven.com/license",
+        "yaw": -1.5707963267948966
+      },
+      {
+        "file": "pano-classic-view-3.jpg",
+        "caption": "Ракурс 3",
+        "author": "Sergej Majboroda",
+        "source": "https://polyhaven.com/a/combination_room",
+        "license": "CC0",
+        "licenseUrl": "https://polyhaven.com/license",
+        "yaw": -3.141592653589793
+      },
+      {
+        "file": "pano-classic-view-4.jpg",
+        "caption": "Ракурс 4",
+        "author": "Sergej Majboroda",
+        "source": "https://polyhaven.com/a/combination_room",
+        "license": "CC0",
+        "licenseUrl": "https://polyhaven.com/license",
+        "yaw": -4.71238898038469
+      }
+    ],
+    "camera": [
+      0,
+      0,
+      0
+    ],
+    "target": [
+      0,
+      0,
+      -1
+    ],
+    "polygon": [
+      [
+        -1,
+        -1
+      ],
+      [
+        1,
+        -1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        -1,
+        1
+      ]
+    ],
+    "source": "https://polyhaven.com/a/combination_room"
+  },
+  {
+    "id": "minimal",
+    "pano": "pano-minimal.jpg",
+    "referenceName": "Lebombo",
+    "desc": "Фотосфера: Lebombo · Светлая комната с открытой планировкой",
+    "photos": [
+      {
+        "file": "pano-minimal-view-1.jpg",
+        "caption": "Ракурс 1",
+        "author": "Greg Zaal",
+        "source": "https://polyhaven.com/a/lebombo",
+        "license": "CC0",
+        "licenseUrl": "https://polyhaven.com/license",
+        "yaw": -6.283185307179586
+      },
+      {
+        "file": "pano-minimal-view-2.jpg",
+        "caption": "Ракурс 2",
+        "author": "Greg Zaal",
+        "source": "https://polyhaven.com/a/lebombo",
+        "license": "CC0",
+        "licenseUrl": "https://polyhaven.com/license",
+        "yaw": -1.5707963267948966
+      },
+      {
+        "file": "pano-minimal-view-3.jpg",
+        "caption": "Ракурс 3",
+        "author": "Greg Zaal",
+        "source": "https://polyhaven.com/a/lebombo",
+        "license": "CC0",
+        "licenseUrl": "https://polyhaven.com/license",
+        "yaw": -3.141592653589793
+      }
+    ],
+    "allPhotos": [
+      {
+        "file": "pano-minimal-view-1.jpg",
+        "caption": "Ракурс 1",
+        "author": "Greg Zaal",
+        "source": "https://polyhaven.com/a/lebombo",
+        "license": "CC0",
+        "licenseUrl": "https://polyhaven.com/license",
+        "yaw": -6.283185307179586
+      },
+      {
+        "file": "pano-minimal-view-2.jpg",
+        "caption": "Ракурс 2",
+        "author": "Greg Zaal",
+        "source": "https://polyhaven.com/a/lebombo",
+        "license": "CC0",
+        "licenseUrl": "https://polyhaven.com/license",
+        "yaw": -1.5707963267948966
+      },
+      {
+        "file": "pano-minimal-view-3.jpg",
+        "caption": "Ракурс 3",
+        "author": "Greg Zaal",
+        "source": "https://polyhaven.com/a/lebombo",
+        "license": "CC0",
+        "licenseUrl": "https://polyhaven.com/license",
+        "yaw": -3.141592653589793
+      },
+      {
+        "file": "pano-minimal-view-4.jpg",
+        "caption": "Ракурс 4",
+        "author": "Greg Zaal",
+        "source": "https://polyhaven.com/a/lebombo",
+        "license": "CC0",
+        "licenseUrl": "https://polyhaven.com/license",
+        "yaw": -4.71238898038469
+      }
+    ],
+    "camera": [
+      0,
+      0,
+      0
+    ],
+    "target": [
+      0,
+      0,
+      -1
+    ],
+    "polygon": [
+      [
+        -1,
+        -1
+      ],
+      [
+        1,
+        -1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        -1,
+        1
+      ]
+    ],
+    "source": "https://polyhaven.com/a/lebombo"
+  },
+  {
+    "id": "attic",
+    "pano": "pano-attic.jpg",
+    "referenceName": "Pine Attic",
+    "desc": "Фотосфера: Pine Attic · Мансарда с деревянной отделкой",
+    "photos": [
+      {
+        "file": "pano-attic-view-1.jpg",
+        "caption": "Ракурс 1",
+        "author": "Sergej Majboroda",
+        "source": "https://polyhaven.com/a/pine_attic",
+        "license": "CC0",
+        "licenseUrl": "https://polyhaven.com/license",
+        "yaw": -6.283185307179586
+      },
+      {
+        "file": "pano-attic-view-2.jpg",
+        "caption": "Ракурс 2",
+        "author": "Sergej Majboroda",
+        "source": "https://polyhaven.com/a/pine_attic",
+        "license": "CC0",
+        "licenseUrl": "https://polyhaven.com/license",
+        "yaw": -1.5707963267948966
+      },
+      {
+        "file": "pano-attic-view-3.jpg",
+        "caption": "Ракурс 3",
+        "author": "Sergej Majboroda",
+        "source": "https://polyhaven.com/a/pine_attic",
+        "license": "CC0",
+        "licenseUrl": "https://polyhaven.com/license",
+        "yaw": -3.141592653589793
+      }
+    ],
+    "allPhotos": [
+      {
+        "file": "pano-attic-view-1.jpg",
+        "caption": "Ракурс 1",
+        "author": "Sergej Majboroda",
+        "source": "https://polyhaven.com/a/pine_attic",
+        "license": "CC0",
+        "licenseUrl": "https://polyhaven.com/license",
+        "yaw": -6.283185307179586
+      },
+      {
+        "file": "pano-attic-view-2.jpg",
+        "caption": "Ракурс 2",
+        "author": "Sergej Majboroda",
+        "source": "https://polyhaven.com/a/pine_attic",
+        "license": "CC0",
+        "licenseUrl": "https://polyhaven.com/license",
+        "yaw": -1.5707963267948966
+      },
+      {
+        "file": "pano-attic-view-3.jpg",
+        "caption": "Ракурс 3",
+        "author": "Sergej Majboroda",
+        "source": "https://polyhaven.com/a/pine_attic",
+        "license": "CC0",
+        "licenseUrl": "https://polyhaven.com/license",
+        "yaw": -3.141592653589793
+      },
+      {
+        "file": "pano-attic-view-4.jpg",
+        "caption": "Ракурс 4",
+        "author": "Sergej Majboroda",
+        "source": "https://polyhaven.com/a/pine_attic",
+        "license": "CC0",
+        "licenseUrl": "https://polyhaven.com/license",
+        "yaw": -4.71238898038469
+      }
+    ],
+    "camera": [
+      0,
+      0,
+      0
+    ],
+    "target": [
+      0,
+      0,
+      -1
+    ],
+    "polygon": [
+      [
+        -1,
+        -1
+      ],
+      [
+        1,
+        -1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        -1,
+        1
+      ]
+    ],
+    "source": "https://polyhaven.com/a/pine_attic"
+  },
+  {
+    "id": "lounge",
+    "pano": "pano-lounge.jpg",
+    "referenceName": "Anniversary Lounge",
+    "desc": "Фотосфера: Anniversary Lounge · Гостиная с мягким светом",
+    "photos": [
+      {
+        "file": "pano-lounge-view-1.jpg",
+        "caption": "Ракурс 1",
+        "author": "Greg Zaal",
+        "source": "https://polyhaven.com/a/anniversary_lounge",
+        "license": "CC0",
+        "licenseUrl": "https://polyhaven.com/license",
+        "yaw": -6.283185307179586
+      },
+      {
+        "file": "pano-lounge-view-2.jpg",
+        "caption": "Ракурс 2",
+        "author": "Greg Zaal",
+        "source": "https://polyhaven.com/a/anniversary_lounge",
+        "license": "CC0",
+        "licenseUrl": "https://polyhaven.com/license",
+        "yaw": -1.5707963267948966
+      },
+      {
+        "file": "pano-lounge-view-3.jpg",
+        "caption": "Ракурс 3",
+        "author": "Greg Zaal",
+        "source": "https://polyhaven.com/a/anniversary_lounge",
+        "license": "CC0",
+        "licenseUrl": "https://polyhaven.com/license",
+        "yaw": -3.141592653589793
+      }
+    ],
+    "allPhotos": [
+      {
+        "file": "pano-lounge-view-1.jpg",
+        "caption": "Ракурс 1",
+        "author": "Greg Zaal",
+        "source": "https://polyhaven.com/a/anniversary_lounge",
+        "license": "CC0",
+        "licenseUrl": "https://polyhaven.com/license",
+        "yaw": -6.283185307179586
+      },
+      {
+        "file": "pano-lounge-view-2.jpg",
+        "caption": "Ракурс 2",
+        "author": "Greg Zaal",
+        "source": "https://polyhaven.com/a/anniversary_lounge",
+        "license": "CC0",
+        "licenseUrl": "https://polyhaven.com/license",
+        "yaw": -1.5707963267948966
+      },
+      {
+        "file": "pano-lounge-view-3.jpg",
+        "caption": "Ракурс 3",
+        "author": "Greg Zaal",
+        "source": "https://polyhaven.com/a/anniversary_lounge",
+        "license": "CC0",
+        "licenseUrl": "https://polyhaven.com/license",
+        "yaw": -3.141592653589793
+      },
+      {
+        "file": "pano-lounge-view-4.jpg",
+        "caption": "Ракурс 4",
+        "author": "Greg Zaal",
+        "source": "https://polyhaven.com/a/anniversary_lounge",
+        "license": "CC0",
+        "licenseUrl": "https://polyhaven.com/license",
+        "yaw": -4.71238898038469
+      }
+    ],
+    "camera": [
+      0,
+      0,
+      0
+    ],
+    "target": [
+      0,
+      0,
+      -1
+    ],
+    "polygon": [
+      [
+        -1,
+        -1
+      ],
+      [
+        1,
+        -1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        -1,
+        1
+      ]
+    ],
+    "source": "https://polyhaven.com/a/anniversary_lounge"
+  }
+]

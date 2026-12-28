@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="color-scheme" content="light"><title>Место — ремонт и отделка в Екатеринбурге</title><link rel="stylesheet" href="styles/portfolio.css">
+<link rel="stylesheet" href="styles/case-concept.css"></head>
+<body>
+<main id="stage" aria-label="Интерактивная карта Екатеринбурга"><canvas id="scene"></canvas><div id="shade"></div><div id="noise"></div><div id="flightProgress"></div>
+<header><a class="brand" id="homeBrand" href="./" aria-label="Место — карта"><i class="mark"></i><div>МЕСТО<small>РЕМОНТ И ОТДЕЛКА</small></div></a>
+<nav class="headNav" aria-label="Навигация"><span class="edition">ГОРОД / ОБЪЕКТЫ</span><a id="aboutLink" href="about.html">О студии <span>↗</span></a>
+</nav>
+</header>
+<section class="cityTitle" id="cityTitle"><div class="eyebrow">Екатеринбург · Демо-портфолио</div><h1>Пространства,<br><span class="line2">в которых хочется жить.</span></h1><p class="desc">Ремонт квартир под ключ, отделка и плиточные работы. Загляните в интерьеры и изучите детали.</p><button type="button" class="contactLaunch" id="contactMain">Обсудить ремонт <span aria-hidden="true">↗</span></button>
+</section>
+<div id="pins"></div><div id="tourPins" aria-label="Детали интерьера"></div>
+<aside id="projectCard" aria-live="polite"><img id="thumb" alt="" width="100" height="90" decoding="async"><div><p id="projectNo">ПРОЕКТ 01</p><h2 id="projectName">Тихий модернизм</h2><p id="projectDesc">Глубина зелёного · орех · паркет</p></div><button id="enter">Посмотреть проект <span class="arrow">↗</span></button>
+</aside>
+<nav id="rail" aria-label="Выбор проекта">
+</nav><button id="resetMap" title="Обзор города" aria-label="Обзор города">⌂</button><div id="mapHint"><span class="dot"></span> Перетащите карту · Колесо вверх — приблизить · ПКМ — повернуть</div><a id="attribution" href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© OpenStreetMap contributors</a><div id="loadingMap">ПРОСТРАНСТВО ЗАГРУЖАЕТСЯ</div>
+<button id="backMap"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" class="bi bi-arrow-left" viewBox="0 0 16 16">
+  <path fill-rule="evenodd" d="M15 8a.5.5 0 0 0-.5-.5H2.707l3.147-3.146a.5.5 0 1 0-.708-.708l-4 4a.5.5 0 0 0 0 .708l4 4a.5.5 0 0 0 .708-.708L2.707 8.5H14.5A.5.5 0 0 0 15 8"/>
+</svg><span>Назад к проекту</span></button>
+<section id="interiorUI"><div class="eyebrow">Внутри пространства</div><h2 id="insideName"></h2><p class="desktopHint">W A S D / клик по полу — пройти · мышь — осмотреться</p><p class="mobileHint">Проведите пальцем, чтобы осмотреться</p>
+</section><div id="tourTopTools"><button id="toggleTourPins" aria-pressed="true" aria-label="Скрыть точки"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" class="bi bi-eye" viewBox="0 0 16 16">
+  <path d="M16 8s-3-5.5-8-5.5S0 8 0 8s3 5.5 8 5.5S16 8 16 8M1.173 8a13 13 0 0 1 1.66-2.043C4.12 4.668 5.88 3.5 8 3.5s3.879 1.168 5.168 2.457A13 13 0 0 1 14.828 8q-.086.13-.195.288c-.335.48-.83 1.12-1.465 1.755C11.879 11.332 10.119 12.5 8 12.5s-3.879-1.168-5.168-2.457A13 13 0 0 1 1.172 8z"/>
+  <path d="M8 5.5a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5M4.5 8a3.5 3.5 0 1 1 7 0 3.5 3.5 0 0 1-7 0"/>
+</svg><span>Точки</span></button><button id="tourFullscreen" aria-label="На весь экран"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" class="bi bi-arrows-fullscreen" viewBox="0 0 16 16">
+  <path fill-rule="evenodd" d="M5.828 10.172a.5.5 0 0 0-.707 0l-4.096 4.096V11.5a.5.5 0 0 0-1 0v3.975a.5.5 0 0 0 .5.5H4.5a.5.5 0 0 0 0-1H1.732l4.096-4.096a.5.5 0 0 0 0-.707m4.344 0a.5.5 0 0 1 .707 0l4.096 4.096V11.5a.5.5 0 1 1 1 0v3.975a.5.5 0 0 1-.5.5H11.5a.5.5 0 0 1 0-1h2.768l-4.096-4.096a.5.5 0 0 1 0-.707m0-4.344a.5.5 0 0 0 .707 0l4.096-4.096V4.5a.5.5 0 1 0 1 0V.525a.5.5 0 0 0-.5-.5H11.5a.5.5 0 0 0 0 1h2.768l-4.096 4.096a.5.5 0 0 0 0 .707m-4.344 0a.5.5 0 0 1-.707 0L1.025 1.732V4.5a.5.5 0 0 1-1 0V.525a.5.5 0 0 1 .5-.5H4.5a.5.5 0 0 1 0 1H1.732l4.096 4.096a.5.5 0 0 1 0 .707"/>
+</svg></button></div>
+<aside id="detailPanel" hidden><button id="closeDetails" aria-label="Закрыть"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" class="bi bi-x-lg" viewBox="0 0 16 16">
+  <path d="M2.146 2.854a.5.5 0 1 1 .708-.708L8 7.293l5.146-5.147a.5.5 0 0 1 .708.708L8.707 8l5.147 5.146a.5.5 0 0 1-.708.708L8 8.707l-5.146 5.147a.5.5 0 0 1-.708-.708L7.293 8z"/>
+</svg></button>
+<nav id="detailTabs">
+</nav><div id="detailBody"></div>
+</aside><div id="walkTools" aria-label="Управление туром"><div class="tourModeTools"><button id="tourPhotos" aria-label="Фотографии интерьера"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" class="bi bi-images" viewBox="0 0 16 16">
+  <path d="M4.502 9a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3"/>
+  <path d="M14.002 13a2 2 0 0 1-2 2h-10a2 2 0 0 1-2-2V5A2 2 0 0 1 2 3a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v8a2 2 0 0 1-1.998 2M14 2H4a1 1 0 0 0-1 1h9.002a2 2 0 0 1 2 2v7A1 1 0 0 0 15 11V3a1 1 0 0 0-1-1M2.002 4a1 1 0 0 0-1 1v8l2.646-2.354a.5.5 0 0 1 .63-.062l2.66 1.773 3.71-3.71a.5.5 0 0 1 .577-.094l1.777 1.947V5a1 1 0 0 0-1-1z"/>
+</svg><span>Фото</span></button><button id="tourDetails" aria-label="Предметы интерьера" hidden><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" class="bi bi-tags" viewBox="0 0 16 16">
+  <path d="M3 2v4.586l7 7L14.586 9l-7-7zM2 2a1 1 0 0 1 1-1h4.586a1 1 0 0 1 .707.293l7 7a1 1 0 0 1 0 1.414l-4.586 4.586a1 1 0 0 1-1.414 0l-7-7A1 1 0 0 1 2 6.586z"/>
+  <path d="M5.5 5a.5.5 0 1 1 0-1 .5.5 0 0 1 0 1m0 1a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3M1 7.086a1 1 0 0 0 .293.707L8.75 15.25l-.043.043a1 1 0 0 1-1.414 0l-7-7A1 1 0 0 1 0 7.586V3a1 1 0 0 1 1-1z"/>
+</svg><span>Детали</span></button></div><button data-move="forward" aria-label="Вперёд">↑</button><button data-move="left" aria-label="Влево">←</button><button data-move="back" aria-label="Назад">↓</button><button data-move="right" aria-label="Вправо">→</button><button id="panoZoomOut" class="panoZoom" aria-label="Отдалить" title="Отдалить"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" class="bi bi-dash-lg" viewBox="0 0 16 16">
+  <path fill-rule="evenodd" d="M2 8a.5.5 0 0 1 .5-.5h11a.5.5 0 0 1 0 1h-11A.5.5 0 0 1 2 8"/>
+</svg></button><button id="panoZoomIn" class="panoZoom" aria-label="Приблизить" title="Приблизить"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" class="bi bi-plus-lg" viewBox="0 0 16 16">
+  <path fill-rule="evenodd" d="M8 2a.5.5 0 0 1 .5.5v5h5a.5.5 0 0 1 0 1h-5v5a.5.5 0 0 1-1 0v-5h-5a.5.5 0 0 1 0-1h5v-5A.5.5 0 0 1 8 2"/>
+</svg></button><button id="resetView" class="resetView"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" class="bi bi-arrow-counterclockwise" viewBox="0 0 16 16">
+  <path fill-rule="evenodd" d="M8 3a5 5 0 1 1-4.546 2.914.5.5 0 0 0-.908-.417A6 6 0 1 0 8 2z"/>
+  <path d="M8 4.466V.534a.25.25 0 0 0-.41-.192L5.23 2.308a.25.25 0 0 0 0 .384l2.36 1.966A.25.25 0 0 0 8 4.466"/>
+</svg><span>Исходный вид</span></button></div>
+<section id="projectGallery" hidden aria-label="Галерея проекта"><div class="galleryShell"><div class="galleryHeading"><button id="galleryBack" aria-label="Вернуться к карте">← К карте</button><div class="galleryProjectNo" id="galleryNo"></div></div><div class="galleryTitleRow"><div><div class="eyebrow">ПОРТФОЛИО · ЕКАТЕРИНБУРГ</div><h2 id="galleryAddress"></h2><p id="gallerySummary"></p></div><button id="galleryTour">360°-тур <span>↗</span></button></div><div id="galleryPhotos" class="galleryPhotos"></div><div id="galleryCredit"></div><div class="galleryFooter"><p>Рассмотрите пространство и детали.</p><button id="galleryTourMobile">360°-тур <span>↗</span></button></div><section class="caseMetrics" id="caseMetrics" aria-label="Проект в цифрах"></section><article id="caseContent" aria-label="Описание проекта"></article></div>
+</section><div id="galleryLightbox" hidden role="dialog" aria-modal="true" aria-label="Увеличенное фото"><button id="lightboxClose" aria-label="Закрыть фото"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" class="bi bi-x-lg" viewBox="0 0 16 16">
+  <path d="M2.146 2.854a.5.5 0 1 1 .708-.708L8 7.293l5.146-5.147a.5.5 0 0 1 .708.708L8.707 8l5.147 5.146a.5.5 0 0 1-.708.708L8 8.707l-5.146 5.147a.5.5 0 0 1-.708-.708L7.293 8z"/>
+</svg></button><button id="lightboxPrev" aria-label="Предыдущее фото"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" class="bi bi-chevron-left" viewBox="0 0 16 16">
+  <path fill-rule="evenodd" d="M11.354 1.646a.5.5 0 0 1 0 .708L5.707 8l5.647 5.646a.5.5 0 0 1-.708.708l-6-6a.5.5 0 0 1 0-.708l6-6a.5.5 0 0 1 .708 0"/>
+</svg></button><img id="lightboxImg" alt=""><button id="lightboxNext" aria-label="Следующее фото"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" class="bi bi-chevron-right" viewBox="0 0 16 16">
+  <path fill-rule="evenodd" d="M4.646 1.646a.5.5 0 0 1 .708 0l6 6a.5.5 0 0 1 0 .708l-6 6a.5.5 0 0 1-.708-.708L10.293 8 4.646 2.354a.5.5 0 0 1 0-.708"/>
+</svg></button><div id="lightboxCaption"></div></div><div id="productZoom" role="dialog" aria-modal="true" aria-label="Фото предмета" hidden><button id="productZoomClose" aria-label="Закрыть фото"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" class="bi bi-x-lg" viewBox="0 0 16 16">
+  <path d="M2.146 2.854a.5.5 0 1 1 .708-.708L8 7.293l5.146-5.147a.5.5 0 0 1 .708.708L8.707 8l5.147 5.146a.5.5 0 0 1-.708.708L8 8.707l-5.146 5.147a.5.5 0 0 1-.708-.708L7.293 8z"/>
+</svg></button><img id="productZoomImg" alt=""></div><div id="transition"><div class="transitionCopy"><p>МЕСТО / ПРОСТРАНСТВО</p><h2 id="transitionTitle"></h2><small id="transitionStatus">Подготавливаем интерьер…</small></div></div><div id="error" role="alert"></div>
+</main>
+<dialog id="contactDialog" aria-labelledby="contactHeading" aria-describedby="contactLead">
+<button class="contactClose" type="button" id="contactClose" aria-label="Закрыть форму"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true" focusable="false"><path d="M5 5l14 14M19 5L5 19"/></svg></button>
+<div class="contactBody"><div class="contactHead"><h2 id="contactHeading" tabindex="-1">Расскажите о ремонте</h2></div>
+<p class="contactLead" id="contactLead">Расскажите, что хотите изменить в квартире. Сформируем черновик заявки.</p>
+<p class="contactContext" id="contactContext" hidden></p>
+<form id="contactForm">
+<label for="contactName">Имя<input id="contactName" autocomplete="given-name" maxlength="80" required placeholder="Как к вам обращаться?"></label>
+<label for="contactWay">Телефон или Telegram<input id="contactWay" autocomplete="off" maxlength="100" required placeholder="+7 999 123-45-67 или @username"></label>
+<label for="contactTask">Что нужно сделать?<textarea id="contactTask" maxlength="1200" required placeholder="Например, ремонт кухни, площадь и желаемые сроки"></textarea></label>
+<button class="contactLaunch" type="submit">Подготовить заявку <span aria-hidden="true">↗</span></button>
+<p class="contactNote">Демонстрационная форма: данные никуда не отправляются. Готовый черновик можно скопировать.</p>
+</form>
+<section id="contactDraftResult" hidden aria-label="Черновик заявки"><label for="contactDraft">Ваш черновик<textarea id="contactDraft" readonly rows="6"></textarea></label><button class="contactLaunch" id="contactCopy" type="button">Скопировать заявку</button><p id="contactCopyStatus" role="status" aria-live="polite"></p>
+</section>
+</div>
+</dialog>
+<script src="bundle.js" defer></script>
+</body>
+</html>
+
+
+
+
+

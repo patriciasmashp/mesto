@@ -1,0 +1,63 @@
+const path = require("path"), assert = require("assert/strict"), { chromium } = require("playwright-core");
+const url = process.env.MESTO_TEST_URL || "http://127.0.0.1:4177/";
+(async () => {
+  const browser = await chromium.launch({ ...(process.env.MESTO_CHROME ? { executablePath: process.env.MESTO_CHROME } : { channel: "chrome" }), headless: true, args: ["--enable-unsafe-swiftshader"] });
+  try {
+    const p = await browser.newPage({ viewport: { width: 1440, height: 900 } });
+    p.setDefaultTimeout(4e4);
+    const errors = [];
+    p.on("pageerror", (e) => errors.push(e.message));
+    await p.goto(url);
+    await p.waitForFunction(() => document.querySelector("#loadingMap").hidden);
+    assert.equal(await p.locator("body").getAttribute("data-map-intro"), "running");
+    const start = await p.locator("body").getAttribute("data-map-position");
+    await p.waitForFunction((s) => document.body.dataset.mapPosition !== s, start);
+    await p.waitForFunction(() => document.body.dataset.mapIntro === "done");
+    const settled = await p.locator("body").getAttribute("data-map-position");
+    assert.notEqual(start, settled);
+    console.log("INTRO CAMERA MOVED", start, "→", settled);
+    await p.waitForTimeout(500);
+    await p.screenshot({ path: "motion-map-final.png" });
+    await p.reload();
+    await p.waitForFunction(() => document.querySelector("#loadingMap").hidden);
+    await p.mouse.move(800, 450);
+    await p.mouse.down();
+    await p.mouse.move(900, 480, { steps: 5 });
+    await p.mouse.up();
+    assert.equal(await p.locator("body").getAttribute("data-map-intro"), "done");
+    const before = await p.locator("body").getAttribute("data-map-position");
+    await p.mouse.move(800, 450);
+    await p.mouse.down();
+    await p.mouse.move(730, 400, { steps: 5 });
+    await p.mouse.up();
+    await p.waitForFunction((s) => document.body.dataset.mapPosition !== s, before);
+    console.log("DRAG INTERRUPTS INTRO");
+    await p.locator("#rail button").nth(1).click();
+    await p.waitForFunction(() => document.querySelector("#projectGallery").classList.contains("galleryVisible"));
+    await p.click("#galleryTour");
+    await p.waitForFunction(() => document.body.dataset.tourKind === "panorama");
+    await p.click("#backMap");
+      await p.waitForFunction(() => document.querySelector("#projectGallery").classList.contains("galleryVisible"));
+      await p.click("#galleryBack");
+      await p.waitForFunction(() => document.querySelector("#projectGallery").hidden);
+    await p.waitForFunction(() => document.body.dataset.mode === "map");
+    assert.equal(errors.length, 0, errors.join(";"));
+    console.log("GALLERY TOUR RETURN PASS");
+    const m = await browser.newPage({ viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true, deviceScaleFactor: 1 });
+    await m.goto(url);
+    await m.waitForFunction(() => document.querySelector("#loadingMap").hidden);
+    await m.locator("#rail button").nth(2).tap();
+    await m.waitForFunction(() => document.querySelector("#projectGallery").classList.contains("galleryVisible"));
+    console.log("MOBILE MAP TAP PASS");
+    const reduced = await browser.newPage({ viewport: { width: 1e3, height: 700 }, reducedMotion: "reduce" });
+    await reduced.goto(url);
+    await reduced.waitForFunction(() => document.querySelector("#loadingMap").hidden);
+    assert.equal(await reduced.locator("body").getAttribute("data-map-intro"), "done");
+    console.log("REDUCED MOTION SKIPS INTRO");
+  } finally {
+    await browser.close();
+  }
+})().catch((e) => {
+  console.error(e);
+  process.exit(1);
+});

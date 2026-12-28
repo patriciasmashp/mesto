@@ -1,0 +1,92 @@
+[
+  {
+    "scene": "villa",
+    "objectId": "wardrobe",
+    "object": "Белый шкаф",
+    "name": "Шкаф София, 2 двери и 2 ящика",
+    "price": 16699,
+    "store": "Hoff",
+    "spec": "80×220×52 см, матовый белый ЛДСП, золотые ручки",
+    "url": "https://hoff.ru/catalog/spalnya/shkafy_dlya_spalni/shkafy_raspashnye/shkaf_sofiya_id10898066/?articul=80772359"
+  },
+  {
+    "scene": "villa",
+    "objectId": "lamp",
+    "object": "Настольная лампа",
+    "name": "Ness E14",
+    "price": 1999,
+    "store": "Hoff",
+    "spec": "20×26×20 см, керамическое основание, бежевый тканевый абажур, E14",
+    "url": "https://hoff.ru/catalog/tovary_dlya_doma/osveschenie/nastolnye_lampy/dekorativnye/lampa_nastolnaya_ness_id208021/?articul=80104352"
+  },
+  {
+    "scene": "villa",
+    "objectId": "bed",
+    "object": "Кровать",
+    "name": "Эстери 1, белый античный",
+    "price": 14999,
+    "store": "Hoff",
+    "spec": "160×200 см, массив дерева, основание включено, матрас отдельно",
+    "url": "https://hoff.ru/catalog/spalnya/krovati/krovati_bez_podemnogo_mehanizma/krovat_bez_podyemnogo_mekhanizma_esteri_1_id8826165/?articul=80540542"
+  },
+  {
+    "scene": "light-classic",
+    "objectId": "table",
+    "object": "Обеденный стол",
+    "name": "WOODVILLE АВИЛЛА 150, тёмный орех",
+    "price": 64900,
+    "store": "СтулСтол.Ру",
+    "spec": "150×110×77 см, раздвижной до 200 см, массив бука, натуральный шпон",
+    "url": "https://www.stulstol.ru/avilla-orekh-temnyy-wv/"
+  },
+  {
+    "scene": "light-classic",
+    "objectId": "chair",
+    "object": "Тёмный стул",
+    "name": "Стул Классика, тёмный орех",
+    "price": 9999,
+    "store": "Hoff",
+    "spec": "41×83,1×42 см, массив берёзы, высота сиденья 46 см",
+    "url": "https://hoff.ru/catalog/kuhnya/obedennye_gruppy/kuhonnye_stulya/stul_klassika_id634752/?articul=80267637"
+  },
+  {
+    "scene": "light-classic",
+    "objectId": "curtains",
+    "object": "Шторы",
+    "name": "HOFF Батик, бежевый",
+    "price": 2999,
+    "store": "Hoff",
+    "spec": "145×300 см, 100% лён, универсальная лента, 1 полотно",
+    "url": "https://hoff.ru/catalog/tovary_dlya_doma/shtory/gotovye_shtory/gotovye_shtory/shtora_batik_id10936336/?articul=80727192"
+  },
+  {
+    "scene": "japandi",
+    "objectId": "bed",
+    "object": "Кровать",
+    "name": "Аврора, белый/ателье светлый",
+    "price": 12999,
+    "store": "Hoff",
+    "spec": "Спальное место 160×200 см, габариты 166×85,5×206,4 см, ЛДСП, матрас отдельно",
+    "url": "https://hoff.ru/catalog/spalnya/krovati/krovati_bez_podemnogo_mehanizma/krovat_avrora_id10853052/?articul=80731016"
+  },
+  {
+    "scene": "japandi",
+    "objectId": "cabinet",
+    "object": "Кухонный шкаф",
+    "name": "Campana Home Синий Гладкий, 1 дверь",
+    "price": 13490,
+    "store": "Campana Home",
+    "spec": "60×87×55 см, корпус ДСП, фасад МДФ 19 мм эмаль, регулируемые ножки, без столешницы",
+    "url": "https://campana-home.ru/catalog/p/6815555664.html"
+  },
+  {
+    "scene": "japandi",
+    "objectId": "table",
+    "object": "Обеденный стол",
+    "name": "DSW Эйдж Лайт, натуральный дуб",
+    "price": 25199,
+    "store": "Hoff",
+    "spec": "120×75×80 см, массив ольхи и шпон дуба, металлическое чёрное основание",
+    "url": "https://hoff.ru/catalog/kuhnya/obedennye_gruppy/kuhonnye_stoly/stol_obedennyy_dsw_eydzh_layt_id10344913/?articul=80636414"
+  }
+]

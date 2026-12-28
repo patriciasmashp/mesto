@@ -1,0 +1,16 @@
+{
+  "dependencies": {
+    "bootstrap-icons": "^1.13.1",
+    "esbuild": "^0.28.2",
+    "playwright-core": "^1.66.1",
+    "three": "^0.180.0"
+  },
+  "name": "mesto-portfolio",
+  "private": true,
+  "scripts": {
+    "build": "node build.cjs",
+    "start": "node server.cjs",
+    "test": "node tests/run.cjs",
+    "test:domain": "node --test tests/domain.test.cjs"
+  }
+}

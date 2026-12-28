@@ -1,0 +1,128 @@
+[
+  {
+    "id": "villa",
+    "objectId": "wardrobe",
+    "file": "detail-villa-1.jpg",
+    "position": [
+      -11.2599,
+      0.5888,
+      4.107
+    ],
+    "uv": [
+      0.4443359375,
+      0.484375
+    ]
+  },
+  {
+    "id": "villa",
+    "objectId": "lamp",
+    "file": "detail-villa-2.jpg",
+    "position": [
+      7.8261,
+      -0.6623,
+      9.0727
+    ],
+    "uv": [
+      0.13671875,
+      0.517578125
+    ]
+  },
+  {
+    "id": "villa",
+    "objectId": "bed",
+    "file": "detail-villa-3.jpg",
+    "position": [
+      8.7705,
+      -5.7216,
+      5.8602
+    ],
+    "uv": [
+      0.09375,
+      0.658203125
+    ]
+  },
+  {
+    "id": "japandi",
+    "objectId": "bed",
+    "file": "detail-japandi-1.jpg",
+    "position": [
+      -9.7698,
+      -5.7216,
+      3.9767
+    ],
+    "uv": [
+      0.4384765625,
+      0.658203125
+    ]
+  },
+  {
+    "id": "japandi",
+    "objectId": "table",
+    "file": "detail-japandi-2.jpg",
+    "position": [
+      4.0102,
+      -3.9733,
+      -10.5892
+    ],
+    "uv": [
+      0.8076171875,
+      0.607421875
+    ]
+  },
+  {
+    "id": "japandi",
+    "objectId": "cabinet",
+    "file": "detail-japandi-3.jpg",
+    "position": [
+      10.5064,
+      -2.9871,
+      -4.9692
+    ],
+    "uv": [
+      0.9296875,
+      0.580078125
+    ]
+  },
+  {
+    "id": "light-classic",
+    "objectId": "table",
+    "file": "detail-light-classic-1.jpg",
+    "position": [
+      5.7714,
+      -3.5538,
+      9.9026
+    ],
+    "uv": [
+      0.166015625,
+      0.595703125
+    ]
+  },
+  {
+    "id": "light-classic",
+    "objectId": "chair",
+    "file": "detail-light-classic-2.jpg",
+    "position": [
+      0.8859,
+      -7.8937,
+      8.9947
+    ],
+    "uv": [
+      0.234375,
+      0.728515625
+    ]
+  },
+  {
+    "id": "light-classic",
+    "objectId": "curtains",
+    "file": "detail-light-classic-3.jpg",
+    "position": [
+      -5.7108,
+      -0.7358,
+      10.5283
+    ],
+    "uv": [
+      0.3291015625,
+      0.51953125
+    ]
+  }
+]
