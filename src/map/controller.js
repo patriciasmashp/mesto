@@ -322,25 +322,6 @@ export function createMapController({ renderer, canvas, mobile, reduce, isActive
     onEnd: () => { overviewDrag = null; }
   });
   if (mobile) $("#mapHint").innerHTML = '<span class="dot"></span> Перетащите карту · Двумя пальцами — масштаб';
-  function intersects(a, b, padding = 0) {
-    return a.left < b.right + padding && a.right > b.left - padding &&
-      a.top < b.bottom + padding && a.bottom > b.top - padding;
-  }
-  function protectContactButton(pins) {
-    if (!mobile) return;
-    const contact = $("#contactMain"), safe = contact.getBoundingClientRect();
-    if (!safe.width || !safe.height || getComputedStyle(contact).visibility !== "visible") return;
-    // Measure together after positioning all pins; don't make UI elements share the CTA hit area.
-    const overlaps = pins.filter(pin => !pin.hidden).map(pin => ({
-      pin,
-      marker: intersects(pin.getBoundingClientRect(), safe, 8),
-      label: intersects(pin.querySelector("b").getBoundingClientRect(), safe, 6)
-    }));
-    for (const { pin, marker, label } of overlaps) {
-      if (marker) pin.hidden = true;
-      pin.classList.toggle("contactLabelOverlap", label);
-    }
-  }
   function positionPins() {
     Object.assign(document.body.dataset, city.diagnostics(selected), {
       mapPosition: mapCamera.position.toArray().map((x) => x.toFixed(3)).join(","),
@@ -352,7 +333,6 @@ export function createMapController({ renderer, canvas, mobile, reduce, isActive
     const pins = [...$("#pins").children];
     markerInfo.forEach((m, i) => {
       const a = m.center.clone().project(mapCamera), b = pins[i];
-      b.classList.remove("contactLabelOverlap");
       if (!show || a.z < -1 || a.z > 1 || Math.abs(a.x) > 1.05 || Math.abs(a.y) > 1.05) {
         b.hidden = true;
         return;
@@ -363,7 +343,6 @@ export function createMapController({ renderer, canvas, mobile, reduce, isActive
       b.style.left = (a.x * 0.5 + 0.5) * w + "px";
       b.style.top = (-a.y * 0.5 + 0.5) * h + "px";
     });
-    protectContactButton(pins);
   }
   function resize(w, h) {
     mapCamera.aspect = w / h;

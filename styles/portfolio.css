@@ -3482,7 +3482,7 @@ body.galleryOpen #contactMain {
 
 /* Map gestures stay on the map, including a finger starting on a project pin. */
 #pins .pin { touch-action: none; }
-#pins .pin.contactLabelOverlap b { opacity: 0 !important; }
 @media (max-width: 850px), (pointer: coarse) {
+  /* Keep the CTA above the pins without hiding map features. */
   body:not(.interior) .cityTitle { z-index: 5; }
 }

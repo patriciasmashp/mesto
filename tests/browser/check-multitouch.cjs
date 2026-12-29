@@ -34,27 +34,30 @@ const url = process.env.MESTO_TEST_URL || "http://127.0.0.1:4177/";
     console.log("SPREAD + PINCH:", spread, "->", await zoom());
     await page.waitForFunction(() => +document.body.dataset.mapZoom < 0.01);
 
-    async function contactClear() {
+    async function contactAbovePins() {
       const result = await page.evaluate(() => {
         const c = document.querySelector("#contactMain"), cr = c.getBoundingClientRect();
         const intersects = r => r.left < cr.right && r.right > cr.left && r.top < cr.bottom && r.bottom > cr.top;
         const overlaps = [...document.querySelectorAll("#pins .pin:not([hidden])")].filter(pin =>
-          intersects(pin.getBoundingClientRect()) || (Number(getComputedStyle(pin.querySelector("b")).opacity) > .1 && intersects(pin.querySelector("b").getBoundingClientRect()))
-        ).map(pin => pin.dataset.project);
+          intersects(pin.getBoundingClientRect())
+        ).map(pin => {
+          const r = pin.getBoundingClientRect();
+          const x = (Math.max(cr.left,r.left) + Math.min(cr.right,r.right)) / 2;
+          const y = (Math.max(cr.top,r.top) + Math.min(cr.bottom,r.bottom)) / 2;
+          const hit = document.elementFromPoint(x,y);
+          return { project: pin.dataset.project, buttonAbove: c === hit || c.contains(hit) };
+        });
         const hit = document.elementFromPoint(cr.x+cr.width/2,cr.y+cr.height/2);
-        const hiddenNearContact = [...document.querySelectorAll("#pins .pin[hidden]")].filter(pin => {
-          const x = parseFloat(pin.style.left), y = parseFloat(pin.style.top), radius = parseFloat(getComputedStyle(pin).width) / 2 + 8;
-          return Number.isFinite(x) && Number.isFinite(y) && x+radius>cr.left && x-radius<cr.right && y+radius>cr.top && y-radius<cr.bottom;
-        }).length;
-        return { overlaps, hiddenNearContact, hit: c === hit || c.contains(hit), visible: getComputedStyle(c).visibility === "visible" };
+        return { overlaps, hit: c === hit || c.contains(hit), visible: getComputedStyle(c).visibility === "visible" };
       });
       assert.equal(result.visible,true);
       assert.equal(result.hit,true);
-      assert.deepEqual(result.overlaps, []);
+      assert.ok(result.overlaps.every(overlap => overlap.buttonAbove), JSON.stringify(result.overlaps));
       return result;
     }
-    const defaultContact = await contactClear();
-    assert.ok(defaultContact.hiddenNearContact > 0, "Default mobile pose reproduces the contact/marker collision");
+    const defaultContact = await contactAbovePins();
+    assert.ok(defaultContact.overlaps.length > 0, "Default mobile pose retains overlapping pins below the contact button");
+    console.log("VISIBLE OVERLAPPING PINS:", defaultContact.overlaps);
     const before = await page.locator("body").getAttribute("data-map-target");
     await touch("touchStart",[point(3,195,530)]);
     for(let i=1;i<=6;i++) {
@@ -63,16 +66,23 @@ const url = process.env.MESTO_TEST_URL || "http://127.0.0.1:4177/";
     }
     await touch("touchEnd",[]);
     await page.waitForFunction(t=>document.body.dataset.mapTarget!==t,before);
-    await contactClear();
+    await contactAbovePins();
     assert.ok(await page.locator("#projectGallery").isHidden());
     await page.locator("#resetMap").tap();
     await page.waitForFunction(() => +document.body.dataset.mapZoom < .01);
-    await contactClear();
+    await contactAbovePins();
     await page.locator("#contactMain").tap();
     await page.waitForFunction(() => document.querySelector("#contactDialog").open);
     await page.locator("#contactClose").tap();
     await page.waitForFunction(() => !document.querySelector("#contactDialog").open);
-    const pin = page.locator("#pins .pin:visible").first();
+    const pinIndex = await page.evaluate(() => [...document.querySelectorAll("#pins .pin")].findIndex(pin => {
+      if (pin.hidden) return false;
+      const r = pin.getBoundingClientRect(), x = r.x+r.width/2, y = r.y+r.height/2;
+      const second = x < 195 ? x + 100 : x - 100;
+      return pin.contains(document.elementFromPoint(x,y)) && document.elementFromPoint(second,y) === document.querySelector("#scene");
+    }));
+    assert.ok(pinIndex >= 0, "A marker outside the CTA remains interactive");
+    const pin = page.locator("#pins .pin").nth(pinIndex);
     // Start the two-finger gesture on a project pin; it must not open a case.
     const box = await pin.boundingBox();
     const mx = box.x + box.width/2, my = box.y + box.height/2;
