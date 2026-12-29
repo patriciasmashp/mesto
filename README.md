@@ -32,7 +32,8 @@ npm test
 | Изменить условное описание / смету / срок | `data/projects/portfolio-cases.json` |
 | Сменить фото, панораму, точку материала или ссылку | `tours/panoramas.json` + JPEG |
 | Цвета дорог, карта, освещение, устранение наложений | `src/map/scene.js` и данные геометрии |
-| Путь подлёта, зум, вращение, управление, выбор объекта | `src/map/controller.js` |
+| Путь подлёта, зум, вращение, выбор объекта | `src/map/controller.js` |
+| Мультитач карты и фотосфер | `src/ui/touch-gestures.js` |
 | Иллюстративные фары вдоль дорог | `src/map/traffic.js` |
 | Вращение/масштабирование фотосферы | `src/tour/viewer.js` |
 | Содержание кейса и просмотр фотографий | `src/ui/gallery.js` |
@@ -60,6 +61,28 @@ npm test
 
 Подробности решений — [docs/architecture.md](docs/architecture.md), язык предметной области — [GLOSSARY.md](GLOSSARY.md).
 
+## Источники и лицензии
+
+**Карта:** © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/). Исходные ответы и производные наборы геометрии доступны в [data/raw](https://github.com/patriciasmashp/mesto/tree/main/data/raw) и [data/map](https://github.com/patriciasmashp/mesto/tree/main/data/map) под ODbL 1.0. Обязательная атрибуция сохранена непосредственно на интерактивной карте.
+
+**Фотографии и панорамы:** [Poly Haven](https://polyhaven.com/license), CC0. Это интерьерные референсы, а не фотографии подтверждённого ремонта по указанным условным адресам. Манифест [tours/panoramas.json](tours/panoramas.json) содержит авторов, источники и лицензии ракурсов.
+
+| Объект | Фотосфера и ракурсы | Автор | Лицензия |
+|---|---|---|---|
+| villa | [Lythwood Room](https://polyhaven.com/a/lythwood_room) | Poly Haven | CC0 |
+| japandi | [Glasshouse Interior](https://polyhaven.com/a/glasshouse_interior) | Poly Haven | CC0 |
+| light-classic | [Cayley Interior](https://polyhaven.com/a/cayley_interior) | Poly Haven | CC0 |
+| bath | [Modern Bathroom](https://polyhaven.com/a/modern_bathroom) | Adrian Kubasa | CC0 |
+| kitchen | [Kiara Interior](https://polyhaven.com/a/kiara_interior) | Greg Zaal | CC0 |
+| classic | [Combination Room](https://polyhaven.com/a/combination_room) | Sergej Majboroda | CC0 |
+| minimal | [Lebombo](https://polyhaven.com/a/lebombo) | Greg Zaal | CC0 |
+| attic | [Pine Attic](https://polyhaven.com/a/pine_attic) | Sergej Majboroda | CC0 |
+| lounge | [Anniversary Lounge](https://polyhaven.com/a/anniversary_lounge) | Greg Zaal | CC0 |
+
+Фото деталей получены из этих же фотосфер. Полные исходные данные об авторах и лицензиях каждого изображения сохранены в манифесте.
+
+**Компоненты:** Three.js, Bootstrap Icons и esbuild — MIT; Playwright Core — Apache 2.0; Manrope — SIL Open Font License 1.1. Тексты лицензий остаются в [licenses/](licenses/), включая [Three.js](licenses/three.txt), [Bootstrap Icons](licenses/bootstrap-icons.txt), [esbuild](licenses/esbuild.txt), [Playwright Core](licenses/playwright-core.txt) и [Manrope](licenses/Manrope-OFL.txt).
+
 ## GitHub Pages
 
-Публичная витрина размещается из отдельной ветки `gh-pages` (HTML, CSS, JS, фото, лицензии). Исходники и данные — в `main`. При обновлении: `npm run build`, затем скопировать только `index.html`, `about.html`, `bundle.js`, `styles/`, `tours/` и `licenses/` в ветку публикации. Все ссылки на сайт относительные. Туры возвращают в исходный кейс, затем кнопка «К карте» возвращает обзор.
+Публичная витрина размещается из отдельной ветки `gh-pages` (HTML, CSS, JS, фото, лицензии). Исходники и данные — в `main`. При обновлении: `npm run build`, затем скопировать только `index.html`, `about.html`, `bundle.js`, `styles/`, `tours/`, `licenses/` и `data-sources.html` в ветку публикации. Все ссылки на сайт относительные. Туры возвращают в исходный кейс, затем кнопка «К карте» возвращает обзор.

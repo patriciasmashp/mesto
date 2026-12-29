@@ -1,34 +1,6 @@
 import { bi } from "../../portfolio-icons.js";
 import { projectNumber, totalProjects, detailPrice } from "../catalog.js";
 const $ = (q) => document.querySelector(q);
-function renderSourceCredits(node, pictures) {
-  node.replaceChildren();
-  let lead = document.createElement("span");
-  lead.textContent = "Фото-референсы · ";
-  node.append(lead);
-  pictures.forEach((v, i) => {
-    if (i) node.append(document.createTextNode(" | "));
-    const author = document.createElement("span");
-    author.textContent = (v.author || "Источник") + " ";
-    node.append(author);
-    if (v.source) {
-      const a = document.createElement("a");
-      a.textContent = "Фото " + (i + 1);
-      a.href = v.source;
-      a.target = "_blank";
-      a.rel = "noopener";
-      node.append(a);
-    }
-    if (v.license) {
-      const a = document.createElement("a");
-      a.textContent = " · " + v.license;
-      a.href = v.licenseUrl || v.source;
-      a.target = "_blank";
-      a.rel = "noopener";
-      node.append(a);
-    }
-  });
-}
 export function createGallery({ mobile, onBack, onEnterTour, onContact }) {
   let galleryShown = false, galleryProject = "", galleryPictures = [], lightboxIndex = 0, hideGalleryTimer = 0;
   const metricsObserver = typeof IntersectionObserver === "function" ? new IntersectionObserver((entries) => { for (const entry of entries) if (entry.isIntersecting) { entry.target.classList.add("caseMetricsReveal"); metricsObserver.unobserve(entry.target); } }, { root: $("#projectGallery"), threshold: 0.25 }) : null;
@@ -78,7 +50,7 @@ export function createGallery({ mobile, onBack, onEnterTour, onContact }) {
     const metrics = $("#caseMetrics"); metrics.replaceChildren(); const metricsHeader = document.createElement("div"); metricsHeader.className = "caseMetricsHeader"; metricsHeader.innerHTML = "<strong>Проект в цифрах</strong><small>Демо-расчёт</small>"; metrics.classList.remove("caseMetricsReveal"); metrics.append(metricsHeader, stats); metricsObserver?.unobserve(metrics); metricsObserver?.observe(metrics);
     const note = document.createElement("p");
     note.className = "caseNote";
-    note.textContent = "Демонстрационный сценарий ремонта: адрес, площадь, смета и сроки условные. Фотографии Poly Haven показывают интерьер, а не выполненные здесь работы.";
+    note.textContent = "Демонстрационный сценарий: адрес, площадь, смета и сроки условные. Фото — референсы интерьеров, не выполненные работы.";
     metrics.append(note);
     const columns = document.createElement("div");
     columns.className = "caseColumns";
@@ -182,7 +154,6 @@ export function createGallery({ mobile, onBack, onEnterTour, onContact }) {
       b.onclick = () => openLightbox(i);
       g.append(b);
     });
-    if (pr.photos.length) renderSourceCredits($("#galleryCredit"), galleryPictures);
   }
   function openLightbox(i) {
     lightboxIndex = (i + galleryPictures.length) % galleryPictures.length;

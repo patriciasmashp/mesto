@@ -11,7 +11,8 @@ const tests = [
   "check-products.cjs",
   "check-interaction-regressions.cjs",
   "check-tour-refined.cjs",
-  "check-header-fixed.cjs"
+  "check-header-fixed.cjs",
+  "check-multitouch.cjs"
 ];
 const run = (args, env = process.env) => {
   const result = spawnSync(process.execPath, args, { cwd: output, stdio: "inherit", env });

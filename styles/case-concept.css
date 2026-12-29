@@ -15,7 +15,7 @@
 #projectGallery .galleryPhoto:first-child { grid-column: 1; grid-row: 1 / span 2; }
 #projectGallery .galleryPhoto img { display: block; width: 100%; height: 100%; object-fit: cover; }
 #projectGallery .galleryPhoto span { position: absolute; bottom: 0; left: 0; padding: 11px 15px; font-size: 12px; color: #fff; background: #0c1628b8 !important; letter-spacing: 0; }
-#projectGallery #galleryCredit { margin: 10px 0 18px; font-size: 11px; color: #a6b4c0; }
+
 #projectGallery .galleryFooter { margin: 0; }
 #projectGallery .caseMetrics { background: #202e3e; padding: 20px 24px 18px; margin: 4px 0 0; }
 #projectGallery .caseMetricsHeader { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; font-size: 14px; color: #f0eee9; padding-bottom: 12px; }
@@ -56,7 +56,7 @@
   #projectGallery .galleryPhotos { grid-template-columns: 1fr 1fr; grid-template-rows: 29vh 15vh; gap: 8px; }
   #projectGallery .galleryPhoto:first-child { grid-column: 1/-1; grid-row: 1; }
   #projectGallery .galleryPhoto span { padding: 6px 9px; font-size: 10px; }
-  #projectGallery #galleryCredit { font-size: 10px; margin-bottom: 10px; }
+
   #projectGallery #galleryTourMobile { background: #efb778 !important; border: 0; border-radius: 3px; color: #121e2d; margin: 0 0 16px; font-size: 15px; padding: 13px 15px; }
   #projectGallery .caseMetrics { padding: 18px 14px; }
   #projectGallery .caseMetricsHeader { flex-wrap: wrap; gap: 4px; }
@@ -95,7 +95,7 @@
 #projectGallery .caseTour { background: #253547; border: 0; border-radius: 100px; min-height: 46px; gap: 16px; padding: 11px 18px; color: #f5e1c4; font-weight: 600; }
 #projectGallery .caseTour:hover { color: #fff; background: #31475b; }
 #projectGallery a, #projectGallery #galleryCredit a, #projectGallery .caseProduct a { text-decoration: none !important; border-bottom: 0 !important; }
-#projectGallery #galleryCredit a { color: #b5c5d5; }
+
 #projectGallery #galleryCredit a:hover { color: #f5dfc2; }
 #projectGallery .caseProduct a { color: #f3d9b4; font-weight: 620; font-size: 13px; padding-top: 5px; }
 #projectGallery .caseProduct a::after { content: "↗"; opacity: .8; margin-left: .5em; display: inline-block; }

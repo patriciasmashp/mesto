@@ -1,4 +1,5 @@
 import * as T from "three";
+import { createTouchGestures } from "../ui/touch-gestures.js";
 const $ = (q) => document.querySelector(q), clamp = T.MathUtils.clamp;
 export function createPanoramaTour({ renderer, canvas, mobile, reduce, onProjectPins }) {
   const scene = new T.Scene();
@@ -64,7 +65,9 @@ export function createPanoramaTour({ renderer, canvas, mobile, reduce, onProject
   function cancel() {
     loadEpoch++;
     active = false;
+    touchGestures.clear();
     drag = null;
+    delete document.body.dataset.tourFov;
   }
   function resize(w, h) {
     camera.aspect = w / h;
@@ -76,6 +79,7 @@ export function createPanoramaTour({ renderer, canvas, mobile, reduce, onProject
     if (!active || !needsRender) return;
     renderer.render(scene, camera);
     onProjectPins(camera);
+    document.body.dataset.tourFov = camera.fov.toFixed(2);
     needsRender = false;
   }
   $("#stage").addEventListener("wheel", (event) => {
@@ -86,24 +90,40 @@ export function createPanoramaTour({ renderer, canvas, mobile, reduce, onProject
   $("#resetView").onclick = reset;
   $("#panoZoomIn").onclick = () => zoom(-8);
   $("#panoZoomOut").onclick = () => zoom(8);
-  canvas.addEventListener("pointerdown", (event) => {
+  function rotateBy(dx, dy) {
     if (!active) return;
-    drag = { x: event.clientX, y: event.clientY };
+    yaw -= dx * 35e-4;
+    pitch = clamp(pitch - dy * 35e-4, -1.54, 1.54);
+    orient();
+  }
+  canvas.addEventListener("pointerdown", (event) => {
+    if (!active || event.pointerType === "touch") return;
+    drag = { id: event.pointerId, x: event.clientX, y: event.clientY };
     canvas.setPointerCapture(event.pointerId);
   });
   canvas.addEventListener("pointermove", (event) => {
-    if (!active || !drag) return;
-    yaw -= (event.clientX - drag.x) * 35e-4;
-    pitch = clamp(pitch - (event.clientY - drag.y) * 35e-4, -1.54, 1.54);
-    drag = { x: event.clientX, y: event.clientY };
-    orient();
+    if (!active || event.pointerType === "touch" || !drag || drag.id !== event.pointerId) return;
+    rotateBy(event.clientX - drag.x, event.clientY - drag.y);
+    drag.x = event.clientX;
+    drag.y = event.clientY;
   });
-  const endDrag = () => {
-    drag = null;
+  const endDrag = (event) => {
+    if (event.pointerType !== "touch" && drag?.id === event.pointerId) drag = null;
   };
   canvas.addEventListener("pointerup", endDrag);
   canvas.addEventListener("pointercancel", endDrag);
-  window.addEventListener("blur", endDrag);
+  canvas.addEventListener("lostpointercapture", endDrag);
+  window.addEventListener("blur", () => { drag = null; });
+  const touchGestures = createTouchGestures({
+    stage: $("#stage"),
+    getOrigin: (target) => target === canvas ? canvas : null,
+    canInteract: () => active,
+    onStart: () => {},
+    onPan: rotateBy,
+    onPinchStart: () => {},
+    onPinch: (delta) => zoom(-delta * 45),
+    onEnd: () => {}
+  });
   const physicalKey = (e) => ({ KeyW: "w", KeyA: "a", KeyS: "s", KeyD: "d" })[e.code] || e.key.toLowerCase();
   window.addEventListener("keydown", (e) => {
     if (!active) return;

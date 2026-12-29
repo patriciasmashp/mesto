@@ -46,7 +46,7 @@ async function enterTour() {
     document.body.classList.remove("flight", "portalClose");
     document.body.classList.add("interior", "panoramaMode");
     $("#interiorUI .desktopHint").textContent = "Перетащите мышью, чтобы осмотреться · колесо — масштаб";
-    $("#interiorUI .mobileHint").textContent = "Проведите пальцем, чтобы осмотреться · + / − — масштаб";
+    $("#interiorUI .mobileHint").textContent = "Проведите пальцем, чтобы осмотреться · Двумя — масштаб";
     $("#tourDetails").hidden = false;
     details.build(project);
     $("#flightProgress").style.width = "0%";
