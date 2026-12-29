@@ -1568,15 +1568,8 @@ body:not(.interior) #attribution:hover {
   font-weight: 600;
   max-width: 90%;
 }
-#galleryCredit {
-  font-size: 10px;
-  color: #b1bfce;
-  margin-top: 8px;
-}
-#galleryCredit a {
-  text-decoration: underline;
-  color: #cbd9e7;
-}
+
+
 .galleryFooter {
   display: flex;
   justify-content: space-between;
@@ -1738,9 +1731,7 @@ body.galleryOpen #attribution {
   .galleryFooter p {
     display: none;
   }
-  #galleryCredit {
-    font-size: 9px;
-  }
+
   #lightboxCaption {
     font-size: 11px;
   }
@@ -1966,11 +1957,7 @@ body:not(.interior) #rail button[aria-pressed=true] span {
 .galleryFooter p {
   display: none;
 }
-#galleryCredit {
-  margin-top: 9px;
-  color: #94a9bb;
-  letter-spacing: .01em;
-}
+
 .galleryOpen #stage header {
   opacity: 0 !important;
 }
@@ -2081,9 +2068,7 @@ body:not(.interior) #scene:active {
   .galleryFooter {
     margin-top: 4px;
   }
-  #galleryCredit {
-    font-size: 9px;
-  }
+
 }
 .panoramaMode #scene {
   cursor: grab;
@@ -3493,4 +3478,11 @@ body.galleryOpen #contactMain {
   .contactLaunch {
     transition: none;
   }
+}
+
+/* Map gestures stay on the map, including a finger starting on a project pin. */
+#pins .pin { touch-action: none; }
+#pins .pin.contactLabelOverlap b { opacity: 0 !important; }
+@media (max-width: 850px), (pointer: coarse) {
+  body:not(.interior) .cityTitle { z-index: 5; }
 }
